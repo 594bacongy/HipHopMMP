@@ -60,6 +60,7 @@ export function Hero() {
                   alt="Street protest still from Lil Baby's The Bigger Picture music video showing demonstrators gathered in black attire with protest signs"
                   fill
                   priority
+                  unoptimized
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
                 />

@@ -96,6 +96,7 @@ export function MediaSection() {
             src={frame.src}
             alt={frame.alt}
             fill
+            unoptimized
             loading="lazy"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 55vw, 600px"
             className="object-cover transition-transform duration-500 group-hover:scale-[1.015]"
@@ -480,14 +481,17 @@ export function MediaSection() {
               </div>
             </div>
 
-            {/* Clean full-size image */}
-            <div className="relative h-[46vh] min-h-[260px] w-full shrink-0 bg-[#101012] sm:h-[54vh]">
+            {/* Clean full-size image — direct unoptimized rendering with explicit dimensions so flex never collapses it */}
+            <div className="flex shrink-0 items-center justify-center bg-[#101012] p-2 sm:p-4">
               <Image
+                key={activeFrame.id}
                 src={activeFrame.src}
                 alt={activeFrame.alt}
-                fill
-                sizes="100vw"
-                className="object-contain"
+                width={activeFrame.width}
+                height={activeFrame.height}
+                unoptimized
+                priority
+                className="max-h-[56vh] w-auto max-w-full object-contain"
               />
             </div>
 
