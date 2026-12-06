@@ -1,122 +1,169 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowDown } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { Menu, X } from 'lucide-react';
 
-const NAV_LINKS = [
-  { href: '#about', label: 'About', num: '01' },
-  { href: '#music', label: 'Music', num: '02' },
-  { href: '#interviews', label: 'Oral History', num: '03' },
-  { href: '#media', label: 'Visuals', num: '04' },
-  { href: '#themes', label: '5 Themes', num: '05' },
-  { href: '#sources', label: 'Sources', num: '06' },
-  { href: '#team', label: 'Authors', num: '07' },
+interface NavItem {
+  id: string;
+  href: string;
+  label: string;
+  observeIds: string[];
+}
+
+const NAV_ITEMS: NavItem[] = [
+  { id: 'about', href: '#about', label: 'About', observeIds: ['about'] },
+  { id: 'music', href: '#music', label: 'Music', observeIds: ['music'] },
+  { id: 'media', href: '#media', label: 'Visuals', observeIds: ['media'] },
+  { id: 'interviews', href: '#interviews', label: 'Interviews', observeIds: ['interviews'] },
+  { id: 'education', href: '#education', label: 'Education', observeIds: ['education', 'synthesis'] },
 ];
 
 export const Navbar: React.FC = () => {
-  const [isOpen, setIsOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [activeId, setActiveId] = useState<string>('');
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 20);
+    const onScroll = () => {
+      setScrolled(window.scrollY > 16);
+      if (window.scrollY < 160) {
+        setActiveId('');
+      }
     };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  useEffect(() => {
+    const sections = NAV_ITEMS.flatMap((item) =>
+      item.observeIds
+        .map((id) => document.getElementById(id))
+        .filter((el): el is HTMLElement => Boolean(el))
+    );
+
+    if (sections.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+        if (visible.length > 0) {
+          const targetId = visible[0].target.id;
+          const matched = NAV_ITEMS.find((item) => item.observeIds.includes(targetId));
+          if (matched) {
+            setActiveId(matched.id);
+          }
+        }
+      },
+      {
+        rootMargin: '-25% 0px -55% 0px',
+        threshold: [0.05, 0.2, 0.5],
+      }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && menuOpen) {
+        setMenuOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [menuOpen]);
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-200 ${
+      className={`sticky top-0 z-50 transition-colors duration-200 border-b ${
         scrolled
-          ? 'bg-[#0d0d11]/95 backdrop-blur-sm border-b border-white/10 py-3 shadow-xl'
-          : 'bg-transparent py-5'
+          ? 'bg-[#101012]/95 border-[#302A30] backdrop-blur-sm'
+          : 'bg-[#101012] border-[#302A30]/60'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
-          {/* Brand Logo & Academic Folio */}
-          <a href="#home" className="flex items-center gap-3 group">
-            <div className="w-8 h-8 rounded-full bg-[#1b1712] border border-[#c89643] text-[#e0b064] flex items-center justify-center font-editorial-mono text-xs font-bold">
-              HH
-            </div>
-            <div>
-              <span className="font-editorial-heading font-black tracking-wider text-base sm:text-lg text-[#f5f2eb] block leading-none">
-                CULTURAL HIP HOP
-              </span>
-              <span className="text-[10px] font-editorial-mono tracking-widest text-[#9e9ba8] uppercase block mt-1">
-                EDUC 218 • UMass Amherst
-              </span>
-            </div>
-          </a>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        {/* Wordmark (acts as Home button) */}
+        <a
+          href="#home"
+          onClick={() => setMenuOpen(false)}
+          className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#F4F0EB] hover:text-[#E14B73] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] rounded-sm px-1 -ml-1"
+        >
+          Cultural Hip Hop
+        </a>
 
-          {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
-            {NAV_LINKS.map((link) => (
+        {/* Desktop navigation */}
+        <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-7">
+          {NAV_ITEMS.map((item) => {
+            const isActive = activeId === item.id;
+            return (
               <a
-                key={link.href}
-                href={link.href}
-                className="px-2.5 py-1 text-xs font-editorial-mono text-[#9e9ba8] hover:text-[#e0b064] hover:bg-white/5 transition-colors"
+                key={item.id}
+                href={item.href}
+                aria-current={isActive ? 'location' : undefined}
+                className={`relative py-2 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] rounded-sm ${
+                  isActive
+                    ? 'text-[#F4F0EB]'
+                    : 'text-[#B8B2B7] hover:text-[#F4F0EB]'
+                }`}
               >
-                <span className="text-[#63616e] mr-1">[{link.num}]</span>
-                {link.label}
+                {item.label}
+                <span
+                  aria-hidden="true"
+                  className={`absolute left-0 right-0 -bottom-[1px] h-[2px] transition-opacity duration-200 ${
+                    isActive ? 'bg-[#E14B73] opacity-100' : 'bg-[#9B123D] opacity-0'
+                  }`}
+                />
               </a>
-            ))}
-          </nav>
+            );
+          })}
+        </nav>
 
-          {/* Action CTA */}
-          <div className="hidden sm:flex items-center">
-            <a
-              href="#about"
-              className="px-4 py-2 text-xs font-editorial-mono font-bold tracking-wider uppercase text-black bg-[#c89643] hover:bg-[#e0b064] transition-colors"
-            >
-              Enter Exhibition
-            </a>
-          </div>
-
-          {/* Mobile Menu Toggle */}
-          <div className="flex lg:hidden">
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              type="button"
-              className="p-2 text-[#9e9ba8] hover:text-white focus:outline-none"
-              aria-label="Toggle menu"
-            >
-              {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
-          </div>
-        </div>
+        {/* Mobile menu button */}
+        <button
+          type="button"
+          onClick={() => setMenuOpen((prev) => !prev)}
+          aria-expanded={menuOpen}
+          aria-controls="mobile-navigation"
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          className="md:hidden inline-flex items-center justify-center p-2.5 text-[#F4F0EB] hover:text-[#E14B73] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] rounded"
+        >
+          {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+        </button>
       </div>
 
-      {/* Mobile Drawer */}
-      {isOpen && (
-        <div className="lg:hidden bg-[#141419] border-b border-white/10 px-4 pt-4 pb-6">
-          <div className="flex flex-col gap-2">
-            {NAV_LINKS.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={() => setIsOpen(false)}
-                className="px-3 py-2 text-sm font-editorial-mono text-[#9e9ba8] hover:text-[#e0b064] hover:bg-white/5 transition-colors flex items-center justify-between"
-              >
-                <span>
-                  <span className="text-[#63616e] mr-2">[{link.num}]</span>
-                  {link.label}
-                </span>
-                <span className="text-xs text-[#c89643]">→</span>
-              </a>
-            ))}
-            <div className="pt-3 mt-2 border-t border-white/10">
-              <a
-                href="#about"
-                onClick={() => setIsOpen(false)}
-                className="w-full flex items-center justify-center py-3 text-xs font-editorial-mono font-bold uppercase text-black bg-[#c89643]"
-              >
-                Enter Exhibition
-              </a>
-            </div>
+      {/* Mobile navigation drawer */}
+      {menuOpen && (
+        <nav
+          id="mobile-navigation"
+          aria-label="Mobile navigation"
+          className="md:hidden border-t border-[#302A30] bg-[#1C1A1E] px-4 py-6"
+        >
+          <div className="flex flex-col space-y-1">
+            {NAV_ITEMS.map((item) => {
+              const isActive = activeId === item.id;
+              return (
+                <a
+                  key={item.id}
+                  href={item.href}
+                  onClick={() => setMenuOpen(false)}
+                  aria-current={isActive ? 'location' : undefined}
+                  className={`block py-3.5 px-3 text-lg font-display font-medium border-l-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] ${
+                    isActive
+                      ? 'border-[#E14B73] text-[#F4F0EB] bg-[#101012]/50'
+                      : 'border-transparent text-[#B8B2B7] hover:text-[#F4F0EB] hover:border-[#9B123D]'
+                  }`}
+                >
+                  {item.label}
+                </a>
+              );
+            })}
           </div>
-        </div>
+        </nav>
       )}
     </header>
   );

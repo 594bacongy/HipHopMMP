@@ -1,65 +1,134 @@
 'use client';
 
 import React from 'react';
-import { SectionHeader } from '@/components/layout/SectionHeader';
-import { InterviewCard } from '@/components/interviews/InterviewCard';
-import { EmptyState } from '@/components/common/EmptyState';
-import { interviews, interviewsDescription } from '@/data/interviews';
-import { Users2, Feather } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import { interviewSectionData } from '@/data/interviews';
 
-export const InterviewsSection: React.FC = () => {
+export function InterviewsSection() {
+  const { contributor, sectionTitle, intro, statusNote, questions, findings } =
+    interviewSectionData;
+
   return (
-    <section id="interviews" className="py-24 border-b border-white/10 bg-[#0d0d11]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader
-          sectionNumber="03"
-          category="Field Oral Histories"
-          title="Personal Narratives &"
-          italicWord="Lived Experience."
-          subtitle={interviewsDescription.sectionSubtitle}
-        />
+    <section
+      id="interviews"
+      aria-labelledby="interviews-heading"
+      className="border-b border-[#302A30] bg-[#101012] py-16 sm:py-24"
+    >
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+          {/* Left editorial column: title, contributor & fieldwork status */}
+          <div className="lg:col-span-5">
+            <p className="text-sm font-medium text-[#E14B73]">Interviews</p>
+            <h2
+              id="interviews-heading"
+              className="font-display mt-3 text-3xl leading-tight font-semibold tracking-tight text-[#F4F0EB] sm:text-4xl"
+            >
+              {sectionTitle}
+            </h2>
+            <p className="font-meta mt-3 text-xs text-[#B8B2B7]">
+              Research contributor: {contributor}
+            </p>
 
-        {/* Why Perspectives Matter Monograph Block */}
-        <div className="bg-[#141419] border border-white/10 p-8 md:p-10 mb-12">
-          <div className="flex items-center gap-2 font-editorial-mono text-xs text-[#c89643] uppercase tracking-widest mb-3">
-            <Users2 className="w-4 h-4" />
-            <span>Oral History Epistemology</span>
+            <p className="mt-6 text-base leading-relaxed text-[#B8B2B7]">
+              {intro}
+            </p>
+
+            {/* Transparent fieldwork status notice — zero fabricated quotes or waveforms */}
+            <div className="mt-8 border-l-2 border-[#9B123D] bg-[#1C1A1E] p-5">
+              <p className="text-sm font-medium text-[#F4F0EB]">
+                Fieldwork status: In progress
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-[#B8B2B7]">
+                {statusNote}
+              </p>
+            </div>
           </div>
-          <p className="text-sm sm:text-base text-[#9e9ba8] leading-relaxed mb-6 font-light">
-            {interviewsDescription.whyPerspectivesMatter}
-          </p>
-          <div className="p-4 bg-black/40 border-l-2 border-[#c89643] font-editorial-mono text-xs text-[#9e9ba8] leading-relaxed">
-            <span className="font-bold text-white block mb-1">
-              FIELD INTERVIEW METHODOLOGY:
-            </span>
-            {interviewsDescription.methodologyNote}
+
+          {/* Right column: The three core interview questions */}
+          <div className="lg:col-span-7">
+            <div className="border-t border-[#302A30]">
+              {questions.map((item) => (
+                <div
+                  key={item.id}
+                  className="border-b border-[#302A30] py-8 first:pt-6"
+                >
+                  <div className="flex items-baseline gap-4">
+                    <span className="font-meta text-xs text-[#E14B73]">
+                      Question {String(item.number).padStart(2, '0')}
+                    </span>
+                  </div>
+
+                  <h3 className="font-editorial mt-2 text-2xl leading-snug text-[#F4F0EB] sm:text-[1.7rem]">
+                    &ldquo;{item.question}&rdquo;
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-relaxed text-[#B8B2B7]">
+                    {item.inquiryFocus}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            {/* Structured findings view when participant responses are recorded */}
+            {findings.length > 0 && (
+              <div className="mt-10 space-y-6">
+                <h3 className="font-display text-xl font-semibold text-[#F4F0EB]">
+                  Recorded participant responses
+                </h3>
+                {findings.map((finding) => (
+                  <article
+                    key={finding.id}
+                    className="border border-[#302A30] bg-[#1C1A1E] p-6"
+                  >
+                    <p className="font-meta text-xs text-[#E14B73]">
+                      {finding.participantIdentifier}
+                    </p>
+                    <div className="mt-4 space-y-4">
+                      {finding.responses.map((entry) => (
+                        <p
+                          key={entry.questionId}
+                          className="text-sm leading-relaxed text-[#F4F0EB]"
+                        >
+                          {entry.response}
+                        </p>
+                      ))}
+                    </div>
+                    {finding.selectedQuotes && finding.selectedQuotes.length > 0 && (
+                      <div className="mt-4 space-y-2 border-l-2 border-[#9B123D] pl-4">
+                        {finding.selectedQuotes.map((quote, idx) => (
+                          <blockquote
+                            key={idx}
+                            className="font-editorial text-lg text-[#F4F0EB]"
+                          >
+                            &ldquo;{quote}&rdquo;
+                          </blockquote>
+                        ))}
+                      </div>
+                    )}
+                    <p className="mt-4 border-t border-[#302A30] pt-4 text-sm text-[#B8B2B7]">
+                      {finding.interpretation}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            )}
           </div>
         </div>
 
-        {/* Curator Dispatch */}
-        <div className="mb-12">
-          <EmptyState
-            folioRef="FOLIO-ORAL-HISTORIES"
-            dossierTitle="Oral History Field Recordings in Transcription"
-            leadCuratorNote="We are engaging with undergraduate students, local community organizers, and campus DJs across the UMass Amherst community. Each conversation investigates how Hip Hop provides a vernacular for navigating institutional spaces."
-            methodologyDispatch="Recordings are captured with field microphones, edited for clarity, transcribed with ethical participant consent, and qualitatively coded by Kellen, Roy, Sophia, and Nicholas."
-            fieldworkSlots={[
-              'Participant Identity & Campus Affiliation',
-              'Key Reflective Pull-Quote & Audio Snippet',
-              'Linguistic Agency & HHNL Encounter Transcript',
-              'Community Belonging & Everyday Resistance Dialogue',
-              'EDUC 218 Thematic Coding & Synthesis',
-            ]}
-          />
-        </div>
-
-        {/* Grid of Interviews */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          {interviews.map((interview) => (
-            <InterviewCard key={interview.id} interview={interview} />
-          ))}
+        {/* Contextual bridge to Education */}
+        <div className="mt-12 flex justify-end border-t border-[#302A30] pt-8">
+          <a
+            href="#education"
+            className="group inline-flex items-center gap-2 text-sm font-medium text-[#F4F0EB] transition-colors hover:text-[#E14B73] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E14B73]"
+          >
+            <span>Education: Discover the educational connections</span>
+            <ArrowRight
+              className="h-4 w-4 text-[#E14B73] transition-transform group-hover:translate-x-1"
+              aria-hidden="true"
+            />
+          </a>
         </div>
       </div>
     </section>
   );
-};
+}

@@ -1,41 +1,78 @@
-import { ProjectMetadata } from '@/types';
+import { ProjectOverview } from '@/types';
 
-export const projectInfo: ProjectMetadata = {
+export const projectOverview: ProjectOverview = {
   title: 'Cultural Hip Hop',
-  subtitle: 'More Than Music. A Movement of Identity, Expression, and Change.',
-  centralIdea:
-    'Hip Hop is more than entertainment. It is a cultural movement that allows individuals and communities to express themselves, develop their identities, build a sense of belonging, and address social and political issues. Our evolving digital research project explores how Hip Hop connects personal lived experiences to larger societal structures through music, language, visual art, interviews, and cultural literacies.',
-  course: 'EDUC 218',
-  courseTitle: 'Hip Hop Nation Language and Literacy Practices',
+  course: 'EDUC 218: Hip Hop Nation and Literacy',
   institution: 'University of Massachusetts Amherst',
-  semester: 'Fall 2024 / Spring 2025 Final Multimodal Project',
-  researchApproach:
-    'Our methodology integrates critical multimodal discourse analysis, student-led oral histories, lyrical deconstruction, and visual iconography. Rather than viewing Hip Hop as static commodity, we treat it as an active pedagogy—a living epistemic tradition that counters systemic silencing through rhythm, verse, and community solidarity.',
-  pillars: [
+  projectLabel: 'University of Massachusetts Amherst | Multimodal Media Project',
+  heroHeadline: 'More than music.',
+  heroSupportingTitle: 'Cultural Hip Hop',
+  heroDescription:
+    'An exploration of how hip-hop connects personal experiences, cultural identity, education, and social change.',
+  centralResearchQuestion:
+    'How does hip-hop function as a form of cultural expression, community literacy, social commentary, and education beyond entertainment?',
+  abstractSummary: [
+    'Mainstream media often reduces hip-hop to entertainment, commercial charts, or surface-level spectacle. Our multimodal media project begins from a different premise: hip-hop is a cultural movement that allows individuals and communities to express themselves creatively, build a sense of belonging, and confront social and political issues that are frequently overlooked.',
+    'By pairing music, documentary photography, video, personal interviews, and academic scholarship, this publication examines how individual stories inside hip-hop speak directly to larger public realities—from policing and inequality to historical memory and classroom engagement.',
+    'Because hip-hop communicates through spoken language, visual symbolism, and lived experience at once, it deserves serious attention not only as art, but as a meaningful educational resource.',
+  ],
+  methodologyIntro:
+    'Rather than relying on a single discipline, our research group approaches hip-hop through four complementary lenses that are being combined into this evolving publication.',
+  approaches: [
     {
-      title: 'Cultural Expression & Identity',
-      description:
-        'Examining how Black and Brown youth cultivate self-definition, linguistic pride, and ancestral memory through Hip Hop Nation Language (HHNL) and performative style.',
+      number: '01',
+      title: 'Song and lyrical analysis',
+      summary:
+        'Close reading of lyrics, literary devices, personal storytelling, and artistic contradictions to understand how artists frame social and political realities.',
+      contributorNote: 'Led by Roy K.',
     },
     {
-      title: 'Community & Belonging',
-      description:
-        'Documenting the cipher, local block parties, and youth collectives as sanctuaries of mutual aid, collective healing, and cross-generational fellowship.',
+      number: '02',
+      title: 'Music video and visual analysis',
+      summary:
+        'Documentary examination of camera framing, color grading, protest signage, clothing, and gestures as forms of visual and multimodal literacy.',
+      contributorNote: 'Led by Roy K.',
     },
     {
-      title: 'Political & Social Commentary',
-      description:
-        'Investigating the continuum of conscious lyricism addressing systemic racism, economic divestment, carceral violence, and grassroots resistance.',
+      number: '03',
+      title: 'Interviews and personal experiences',
+      summary:
+        'Qualitative conversations examining whether students encounter hip-hop in high school classrooms and how reflective writing shapes engagement.',
+      contributorNote: 'Led by Kellen S.',
     },
     {
-      title: 'Education & Personal Development',
+      number: '04',
+      title: 'Academic course reading connections',
+      summary:
+        'Integrating scholarship from Tricia Rose and Marc Lamont Hill to connect emotional resonance, community solidarity, and classroom practice.',
+      contributorNote: 'Led by Sophia S.',
+    },
+  ],
+  recurringThemes: [
+    {
+      title: 'Cultural expression and identity',
       description:
-        'Analyzing Hip Hop literacies as transformative critical pedagogies that bridge informal street knowledge with academic and civic empowerment.',
+        'How artists and listeners use language, fashion, and personal storytelling to articulate lived experience and self-definition.',
     },
     {
-      title: 'Creative Resistance & Empowerment',
+      title: 'Community and belonging',
       description:
-        'Highlighting how artistic ingenuity—from turntable looping to aerosol murals—reclaims colonized public spaces and asserts sovereign voices.',
+        'How shared songs, visual symbols, and collective voices foster connection and reduce personal isolation.',
+    },
+    {
+      title: 'Political and social commentary',
+      description:
+        'How hip-hop addresses systemic inequality, policing, incarceration, civic participation, and public accountability.',
+    },
+    {
+      title: 'Education and personal development',
+      description:
+        'How music and multimodal texts create openings for critical thinking, media literacy, and reflective student writing.',
+    },
+    {
+      title: 'Creative resistance and empowerment',
+      description:
+        'How artistic platforms amplify marginalized perspectives and turn lived struggle into public expression.',
     },
   ],
 };

@@ -1,160 +1,137 @@
+'use client';
+
 import React from 'react';
-import { SectionHeader } from '@/components/layout/SectionHeader';
-import { projectInfo } from '@/data/projectInfo';
-import { teamMembers } from '@/data/team';
-import { ArrowDownRight, Compass, Feather } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import { projectOverview } from '@/data/projectInfo';
 
-export const AboutSection: React.FC = () => {
+export function AboutSection() {
   return (
-    <section id="about" className="py-24 border-b border-white/10 bg-[#0d0d11]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SectionHeader
-          sectionNumber="01"
-          category="Curatorial Framework & Manifesto"
-          title="More Than Sound Waves:"
-          italicWord="An Epistemic Movement."
-          subtitle="How our EDUC 218 research interrogates Hip Hop as an architecture of cultural sovereignty, community literacy, and political agency."
-        />
-
-        {/* Curatorial Essay Block */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-20 items-start">
-          <div className="lg:col-span-8 space-y-6 text-[#f5f2eb]">
-            <div className="flex items-center gap-2 font-editorial-mono text-xs text-[#c89643] uppercase tracking-widest">
-              <Compass className="w-4 h-4" />
-              <span>Project Manifesto // Central Argument</span>
-            </div>
-
-            <p className="text-xl sm:text-2xl font-serif-display leading-relaxed text-[#f5f2eb] font-light italic">
-              "Hip Hop is more than entertainment. It is a cultural movement that allows individuals and communities to express themselves, develop their identities, build a sense of belonging, and address social and political issues."
+    <section
+      id="about"
+      aria-labelledby="about-heading"
+      className="border-b border-[#302A30] bg-[#101012] py-16 sm:py-24"
+    >
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        {/* Section header + Abstract essay */}
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="lg:col-span-4">
+            <p className="text-sm font-medium text-[#E14B73]">About the project</p>
+            <h2
+              id="about-heading"
+              className="font-display mt-3 text-3xl leading-tight font-semibold tracking-tight text-[#F4F0EB] sm:text-4xl"
+            >
+              Beyond entertainment: hip-hop as lived literacy
+            </h2>
+            <p className="font-meta mt-4 text-xs text-[#B8B2B7]">
+              {projectOverview.course} &middot; {projectOverview.institution}
             </p>
-
-            <div className="text-sm sm:text-base text-[#9e9ba8] leading-relaxed space-y-4 font-light">
-              <p>
-                Too often, mainstream academic institutions and corporate media reduce Hip Hop to a passive commercial commodity—a collection of streaming statistics and radio hooks. In <strong className="text-white font-medium">EDUC 218: Hip Hop Nation Language and Literacy Practices</strong>, our group approaches Hip Hop as a living pedagogical tradition.
-              </p>
-              <p>
-                Through rhythm, rhyme schemes, aerosol art, and communal ciphers, marginalized communities have forged a resilient counter-epistemology. This digital exhibition exists to trace that lineage—connecting personal lived encounters to larger systemic questions of identity, linguistic autonomy, and social justice.
-              </p>
-            </div>
-
-            {/* Fieldwork note */}
-            <div className="p-5 rounded-lg bg-[#141419] border border-white/10 text-xs font-editorial-mono text-[#9e9ba8] leading-relaxed">
-              <span className="text-[#e0b064] font-bold block mb-1">
-                OUR RESEARCH METHODOLOGY:
-              </span>
-              {projectInfo.researchApproach}
-            </div>
           </div>
 
-          {/* Right Column: Institutional Archival Ledger */}
-          <div className="lg:col-span-4 bg-[#141419] border border-white/15 p-6 space-y-5">
-            <div className="flex items-center justify-between border-b border-white/10 pb-3">
-              <span className="font-editorial-mono text-xs uppercase tracking-wider text-white font-bold">
-                Exhibition Registry
-              </span>
-              <span className="font-editorial-mono text-[10px] text-[#c89643]">
-                UMASS-EDUC218
-              </span>
+          <div className="space-y-5 lg:col-span-8">
+            {projectOverview.abstractSummary.map((paragraph, index) => (
+              <p
+                key={index}
+                className={
+                  index === 0
+                    ? 'text-lg leading-relaxed text-[#F4F0EB] sm:text-xl'
+                    : 'text-base leading-relaxed text-[#B8B2B7]'
+                }
+              >
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </div>
+
+        {/* Four complementary research approaches — restrained ruled editorial list */}
+        <div className="mt-16 border-t border-[#302A30] pt-12 sm:mt-20 sm:pt-14">
+          <div className="max-w-2xl">
+            <h3 className="font-display text-2xl font-semibold tracking-tight text-[#F4F0EB]">
+              Research methodology
+            </h3>
+            <p className="mt-3 text-base leading-relaxed text-[#B8B2B7]">
+              {projectOverview.methodologyIntro}
+            </p>
+          </div>
+
+          <ol className="mt-10 grid grid-cols-1 gap-x-10 gap-y-8 border-t border-[#302A30] pt-8 md:grid-cols-2">
+            {projectOverview.approaches.map((method) => (
+              <li
+                key={method.number}
+                className="flex flex-col justify-between border-b border-[#302A30] pb-6 md:border-b-0 md:border-l md:border-[#302A30] md:pb-0 md:pl-6"
+              >
+                <div>
+                  <div className="flex items-baseline justify-between gap-4">
+                    <h4 className="font-display text-lg font-semibold text-[#F4F0EB]">
+                      {method.title}
+                    </h4>
+                    <span className="font-meta text-xs text-[#E14B73]">
+                      {method.number}
+                    </span>
+                  </div>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#B8B2B7]">
+                    {method.summary}
+                  </p>
+                </div>
+                {method.contributorNote && (
+                  <p className="font-meta mt-3 text-xs text-[#B8B2B7]">
+                    {method.contributorNote}
+                  </p>
+                )}
+              </li>
+            ))}
+          </ol>
+        </div>
+
+        {/* Five recurring analytical concepts integrated across the publication */}
+        <div className="mt-16 bg-[#1C1A1E] p-6 sm:mt-20 sm:p-10">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <div className="lg:col-span-4">
+              <p className="text-sm font-medium text-[#E14B73]">
+                Core analytical concepts
+              </p>
+              <h3 className="font-display mt-2 text-2xl font-semibold tracking-tight text-[#F4F0EB]">
+                Five threads running through our work
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#B8B2B7]">
+                Rather than treating these topics in isolation, our group traces
+                all five across lyrics, music video cinematography, interviews,
+                and educational scholarship.
+              </p>
             </div>
 
-            <div className="space-y-4 text-xs font-editorial-mono">
-              <div>
-                <span className="text-[#63616e] block uppercase">INSTITUTION</span>
-                <span className="text-white font-medium">{projectInfo.institution}</span>
-              </div>
-              <div>
-                <span className="text-[#63616e] block uppercase">COURSE</span>
-                <span className="text-[#e0b064] font-medium">
-                  {projectInfo.course}: {projectInfo.courseTitle}
-                </span>
-              </div>
-              <div>
-                <span className="text-[#63616e] block uppercase">RESEARCH COLLECTIVE</span>
-                <span className="text-white">
-                  Kellen S., Roy K., Sophia S., Nicholas S.
-                </span>
-              </div>
-              <div>
-                <span className="text-[#63616e] block uppercase">FORMAT</span>
-                <span className="text-[#9e9ba8]">
-                  Evolving Multimodal Research Monograph
-                </span>
-              </div>
-            </div>
-
-            <div className="pt-4 border-t border-white/10 text-[11px] font-editorial-mono text-[#63616e]">
-              Fieldwork data, audio oral histories, and lyrical analyses are added iteratively throughout the semester.
+            <div className="divide-y divide-[#302A30] lg:col-span-8">
+              {projectOverview.recurringThemes.map((theme) => (
+                <div
+                  key={theme.title}
+                  className="grid grid-cols-1 gap-2 py-4 first:pt-0 last:pb-0 sm:grid-cols-12 sm:gap-6"
+                >
+                  <h4 className="font-medium text-[#F4F0EB] sm:col-span-5">
+                    {theme.title}
+                  </h4>
+                  <p className="text-sm leading-relaxed text-[#B8B2B7] sm:col-span-7">
+                    {theme.description}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         </div>
 
-        {/* The 5 Pillars — Editorial Monograph Format */}
-        <div>
-          <div className="flex items-center justify-between pb-4 border-b border-white/10 mb-8">
-            <h3 className="font-editorial-heading text-lg sm:text-xl text-white uppercase tracking-wider">
-              The Five Theoretical Pillars
-            </h3>
-            <span className="text-xs font-editorial-mono text-[#c89643]">
-              FOUNDATIONAL INQUIRY
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {projectInfo.pillars.map((pillar, idx) => {
-              const romanNumerals = ['I', 'II', 'III', 'IV', 'V'];
-              return (
-                <div
-                  key={idx}
-                  className="bg-[#141419] border border-white/10 p-6 flex flex-col justify-between hover:border-[#c89643]/50 transition-colors duration-200 group"
-                >
-                  <div>
-                    <div className="flex items-center justify-between pb-3 border-b border-white/5 mb-4 font-editorial-mono text-xs">
-                      <span className="text-[#c89643] font-bold">
-                        PILLAR {romanNumerals[idx]}
-                      </span>
-                      <ArrowDownRight className="w-3.5 h-3.5 text-[#63616e] group-hover:text-[#c89643] transition-colors" />
-                    </div>
-
-                    <h4 className="text-base font-bold text-[#f5f2eb] mb-3 group-hover:text-[#e0b064] transition-colors">
-                      {pillar.title}
-                    </h4>
-
-                    <p className="text-xs sm:text-sm text-[#9e9ba8] leading-relaxed font-light">
-                      {pillar.description}
-                    </p>
-                  </div>
-
-                  <div className="mt-6 pt-3 border-t border-white/5 text-[10px] font-editorial-mono text-[#63616e]">
-                    Case studies & song analyses forthcoming.
-                  </div>
-                </div>
-              );
-            })}
-
-            {/* 6th Tile: Living Research Note */}
-            <div className="bg-[#191922] border border-[#c89643]/30 p-6 flex flex-col justify-between">
-              <div>
-                <div className="flex items-center justify-between pb-3 border-b border-white/10 mb-4 font-editorial-mono text-xs text-[#c89643]">
-                  <span>NOTE FROM THE CURATORS</span>
-                  <span>● ACTIVE</span>
-                </div>
-                <h4 className="text-base font-bold text-white mb-3">
-                  Iterative Ingest
-                </h4>
-                <p className="text-xs text-[#9e9ba8] leading-relaxed font-light">
-                  Each pillar will host direct textual, musical, and ethnographic evidence as our interviews and lyrical deconstructions are completed.
-                </p>
-              </div>
-              <a
-                href="#themes"
-                className="mt-6 text-xs font-editorial-mono text-[#e0b064] hover:underline"
-              >
-                Inspect Societal Themes →
-              </a>
-            </div>
-          </div>
+        {/* Contextual bridge to Music */}
+        <div className="mt-10 flex justify-end">
+          <a
+            href="#music"
+            className="group inline-flex items-center gap-2 text-sm font-medium text-[#F4F0EB] transition-colors hover:text-[#E14B73] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E14B73]"
+          >
+            <span>Music: Read the lyrical and cultural analysis</span>
+            <ArrowRight
+              className="h-4 w-4 text-[#E14B73] transition-transform group-hover:translate-x-1"
+              aria-hidden="true"
+            />
+          </a>
         </div>
       </div>
     </section>
   );
-};
+}

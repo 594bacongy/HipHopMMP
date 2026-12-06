@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Cultural Hip Hop | EDUC 218 Final Multimodal Project',
-  description: 'An evolving digital research project exploring Hip Hop as a cultural movement of identity, expression, belonging, and social change. UMass Amherst.',
+  title: 'Cultural Hip Hop | UMass Amherst Multimodal Media Project',
+  description:
+    'An exploration of how hip-hop connects personal experiences, cultural identity, education, and social change. Created for EDUC 218 at UMass Amherst.',
 };
 
 export default function RootLayout({
@@ -13,7 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[#0a0a0c] text-[#f5f5f5] antialiased">
+      <body className="min-h-screen bg-[#101012] text-[#F4F0EB] antialiased">
         {children}
       </body>
     </html>
