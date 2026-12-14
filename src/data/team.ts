@@ -1,10 +1,11 @@
 import { Contributor } from '@/types';
 
 /**
- * Research Contributors
+ * Verified Research Contributors
  *
- * Only confirmed research contributions are listed here.
- * Update Nicholas S. or other members once additional sections are finalized.
+ * Strictly records verified contributions from the group research document (Dec 13)
+ * without inventing unconfirmed individual roles or assigning the unattributed
+ * collective conclusion to a single author.
  */
 export const contributors: Contributor[] = [
   {
@@ -12,27 +13,35 @@ export const contributors: Contributor[] = [
     name: 'Roy K.',
     hasConfirmedRole: true,
     contributions: [
-      'Song analysis (“The Bigger Picture”)',
-      'Music video & visual analysis',
-      'Website development, formatting, and content integration',
+      'Primary song & lyrical analysis (“The Bigger Picture”)',
+      'Music video & 10-frame visual/cinematographic analysis',
+      'Website architecture, formatting, and content integration',
     ],
   },
   {
     id: 'kellen-s',
     name: 'Kellen S.',
     hasConfirmedRole: true,
-    contributions: ['Interview questions and student perspective component'],
+    contributions: [
+      'Interview protocol design & fieldwork across 3 high schools (MA & NJ)',
+      'Documentation of all 4 transcripts and comparative interview analysis',
+    ],
   },
   {
     id: 'sophia-s',
     name: 'Sophia S.',
     hasConfirmedRole: true,
-    contributions: ['Academic course reading connections'],
+    contributions: [
+      'Course reading connections (Tricia Rose & Marc Lamont Hill)',
+      'Theoretical synthesis linking lived struggle, vulnerability, and schooling',
+    ],
   },
   {
     id: 'nicholas-s',
     name: 'Nicholas S.',
     hasConfirmedRole: false,
-    contributions: ['Research group member'],
+    contributions: ['EDUC 218 Multimodal Media Project group member'],
+    verificationNote:
+      'Specific individual task allocation pending final group confirmation prior to presentation.',
   },
 ];

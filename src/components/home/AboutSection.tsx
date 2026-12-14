@@ -12,7 +12,7 @@ export function AboutSection() {
       className="border-b border-[#302A30] bg-[#101012] py-16 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
-        {/* Section header + Abstract essay */}
+        {/* Section header + Completed abstract essay */}
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <p className="text-sm font-medium text-[#E14B73]">About the project</p>
@@ -20,11 +20,20 @@ export function AboutSection() {
               id="about-heading"
               className="font-display mt-3 text-3xl leading-tight font-semibold tracking-tight text-[#F4F0EB] sm:text-4xl"
             >
-              Beyond entertainment: hip-hop as lived literacy
+              Bridging cultural expression and classroom literacy
             </h2>
-            <p className="font-meta mt-4 text-xs text-[#B8B2B7]">
-              {projectOverview.course} &middot; {projectOverview.institution}
-            </p>
+            <div className="font-meta mt-5 space-y-1.5 border-l-2 border-[#302A30] pl-3.5 text-xs leading-relaxed text-[#B8B2B7]">
+              <p className="font-medium text-[#F4F0EB]">
+                {projectOverview.institution} · {projectOverview.college}
+              </p>
+              <p>{projectOverview.course}</p>
+              <p>Instructor: {projectOverview.instructor}</p>
+              <p>Semester: {projectOverview.semester}</p>
+              <p className="pt-1 text-[#E14B73]">
+                Presentations: {projectOverview.presentationDates.inClass} &middot;{' '}
+                Research Showcase Dec 16, 2026
+              </p>
+            </div>
           </div>
 
           <div className="space-y-5 lg:col-span-8">
@@ -43,18 +52,18 @@ export function AboutSection() {
           </div>
         </div>
 
-        {/* Four complementary research approaches — restrained ruled editorial list */}
+        {/* Five completed research components — restrained ruled editorial list */}
         <div className="mt-16 border-t border-[#302A30] pt-12 sm:mt-20 sm:pt-14">
           <div className="max-w-2xl">
             <h3 className="font-display text-2xl font-semibold tracking-tight text-[#F4F0EB]">
-              Research methodology
+              Completed research methodology
             </h3>
             <p className="mt-3 text-base leading-relaxed text-[#B8B2B7]">
               {projectOverview.methodologyIntro}
             </p>
           </div>
 
-          <ol className="mt-10 grid grid-cols-1 gap-x-10 gap-y-8 border-t border-[#302A30] pt-8 md:grid-cols-2">
+          <ol className="mt-10 grid grid-cols-1 gap-x-10 gap-y-8 border-t border-[#302A30] pt-8 md:grid-cols-2 lg:grid-cols-3">
             {projectOverview.approaches.map((method) => (
               <li
                 key={method.number}
@@ -83,20 +92,23 @@ export function AboutSection() {
           </ol>
         </div>
 
-        {/* Five recurring analytical concepts integrated across the publication */}
-        <div className="mt-16 bg-[#1C1A1E] p-6 sm:mt-20 sm:p-10">
+        {/* Evidence-backed Thematic Synthesis (#themes preserved for shared links) */}
+        <div
+          id="themes"
+          className="mt-16 scroll-mt-24 bg-[#1C1A1E] p-6 sm:mt-20 sm:p-10"
+        >
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="lg:col-span-4">
               <p className="text-sm font-medium text-[#E14B73]">
-                Core analytical concepts
+                Thematic synthesis
               </p>
               <h3 className="font-display mt-2 text-2xl font-semibold tracking-tight text-[#F4F0EB]">
-                Five threads running through our work
+                Five threads grounded in our research
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#B8B2B7]">
-                Rather than treating these topics in isolation, our group traces
-                all five across lyrics, music video cinematography, interviews,
-                and educational scholarship.
+                Each analytical theme below connects concrete evidence across Lil
+                Baby’s lyrics, video frames, high school interviews, and course
+                readings rather than functioning as abstract labels.
               </p>
             </div>
 
@@ -104,14 +116,24 @@ export function AboutSection() {
               {projectOverview.recurringThemes.map((theme) => (
                 <div
                   key={theme.title}
-                  className="grid grid-cols-1 gap-2 py-4 first:pt-0 last:pb-0 sm:grid-cols-12 sm:gap-6"
+                  className="grid grid-cols-1 gap-3 py-5 first:pt-0 last:pb-0 sm:grid-cols-12 sm:gap-6"
                 >
-                  <h4 className="font-medium text-[#F4F0EB] sm:col-span-5">
-                    {theme.title}
-                  </h4>
-                  <p className="text-sm leading-relaxed text-[#B8B2B7] sm:col-span-7">
-                    {theme.description}
-                  </p>
+                  <div className="sm:col-span-5">
+                    <p className="font-meta text-[11px] text-[#E14B73]">
+                      {theme.number}
+                    </p>
+                    <h4 className="mt-1 font-medium text-[#F4F0EB]">
+                      {theme.title}
+                    </h4>
+                    <p className="mt-1.5 text-xs leading-relaxed text-[#B8B2B7]">
+                      {theme.description}
+                    </p>
+                  </div>
+                  <ul className="space-y-2 border-l border-[#302A30] pl-4 text-xs leading-relaxed text-[#B8B2B7] sm:col-span-7">
+                    {theme.evidenceConnections.map((evidence, idx) => (
+                      <li key={idx}>{evidence}</li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>

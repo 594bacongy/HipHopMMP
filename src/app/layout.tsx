@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Cultural Hip Hop | UMass Amherst Multimodal Media Project',
+  title: 'Cultural Hip Hop | EDUC 218 Multimodal Media Project · UMass Amherst',
   description:
-    'An exploration of how hip-hop connects personal experiences, cultural identity, education, and social change. Created for EDUC 218 at UMass Amherst.',
+    'Multimodal Media Project for EDUC 218 (Dr. Kofi-Charu Nat Turner, Fall 2026) at UMass Amherst College of Education examining how hip-hop connects lived experience, critical literacy, visual culture, and education.',
 };
 
 export default function RootLayout({

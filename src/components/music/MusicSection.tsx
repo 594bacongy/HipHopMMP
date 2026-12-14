@@ -1,21 +1,29 @@
 'use client';
 
-import React from 'react';
-import { ArrowRight, ExternalLink } from 'lucide-react';
+import React, { useState } from 'react';
+import { ArrowRight, ChevronDown, ExternalLink } from 'lucide-react';
 import { songAnalyses } from '@/data/musicAnalyses';
 
 const internalSections = [
   { href: '#music-overview', label: 'Overview' },
-  { href: '#music-lyrics', label: 'Lyrics' },
-  { href: '#music-techniques', label: 'Artistic techniques' },
+  { href: '#music-lyrics', label: 'Lyrical interpretations (7)' },
+  { href: '#music-techniques', label: 'Literary & artistic craft' },
+  { href: '#music-audio', label: 'Musical & vocal delivery' },
   { href: '#music-complexities', label: 'Complexities' },
-  { href: '#music-significance', label: 'Cultural significance' },
-  { href: '#music-classroom', label: 'Classroom applications' },
+  { href: '#music-significance', label: 'Cultural & classroom value' },
 ];
 
 export function MusicSection() {
   const analysis = songAnalyses[0];
+  const [expandedSignificance, setExpandedSignificance] = useState<
+    Record<string, boolean>
+  >({});
+
   if (!analysis) return null;
+
+  const toggleSignificance = (id: string) => {
+    setExpandedSignificance((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
 
   return (
     <section
@@ -28,7 +36,7 @@ export function MusicSection() {
         <header className="border-b border-[#302A30] pb-10">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <p className="text-sm font-medium text-[#E14B73]">
-              Music analysis &middot; {analysis.title} ({analysis.releaseYear})
+              Primary song case study &middot; {analysis.title} ({analysis.releaseYear})
             </p>
             <p className="font-meta text-xs text-[#B8B2B7]">
               Research contributor: {analysis.contributor}
@@ -56,7 +64,7 @@ export function MusicSection() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-[#E14B73] transition-colors hover:text-[#F4F0EB] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E14B73]"
             >
-              Watch official music video on YouTube
+              Listen &amp; watch official video on YouTube
               <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
             </a>
           </div>
@@ -64,13 +72,12 @@ export function MusicSection() {
 
         {/* Main featured article layout with lightweight internal contents navigation */}
         <div className="mt-12 grid grid-cols-1 gap-12 lg:grid-cols-12">
-          {/* Lightweight internal contents menu */}
           <aside className="lg:col-span-3">
             <nav
               aria-label="Music article contents"
               className="border-l border-[#302A30] pl-4 lg:sticky lg:top-24"
             >
-              <p className="font-meta text-xs text-[#B8B2B7]">In this article</p>
+              <p className="font-meta text-xs text-[#B8B2B7]">In this case study</p>
               <ul className="mt-3 space-y-2.5 text-sm">
                 {internalSections.map((item) => (
                   <li key={item.href}>
@@ -109,26 +116,52 @@ export function MusicSection() {
               </div>
             </article>
 
-            {/* 2. Lyrical analysis — varied editorial composition with ruby pull quotes */}
+            {/* 2. Lyrical analysis — 7 thematic interpretations */}
             <article id="music-lyrics" className="scroll-mt-24 border-t border-[#302A30] pt-12">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="font-display text-2xl font-semibold text-[#F4F0EB]">
                   Lyrical analysis
                 </h3>
                 <p className="font-meta text-xs text-[#B8B2B7]">
-                  Selected excerpts &middot; 7 thematic readings
+                  Brief excerpts &middot; All 7 group interpretations
                 </p>
               </div>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#B8B2B7]">
-                Short lyrical excerpts from &ldquo;{analysis.title}&rdquo; paired
-                with close interpretive commentary examining how personal experience
-                connects to collective reality.
+                Brief excerpts from &ldquo;{analysis.title}&rdquo; paired with
+                close literary interpretation rather than reproducing complete
+                copyrighted lyrics.
               </p>
 
               <div className="mt-8 space-y-8">
                 {analysis.lyricalInterpretations.map((item, idx) => {
-                  // Alternate visual emphasis so not every quotation sits in an identical box
                   const isFeatureSpread = idx === 0 || idx === 3 || idx === 6;
+                  const isSigOpen = Boolean(expandedSignificance[item.id]);
+
+                  const sigBlock = (
+                    <div className="mt-3">
+                      <button
+                        type="button"
+                        onClick={() => toggleSignificance(item.id)}
+                        aria-expanded={isSigOpen}
+                        className="inline-flex items-center gap-1.5 text-xs font-medium text-[#E14B73] transition-colors hover:text-[#F4F0EB] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E14B73]"
+                      >
+                        <span>
+                          {isSigOpen ? 'Hide broader significance' : 'Broader significance'}
+                        </span>
+                        <ChevronDown
+                          className={`h-3.5 w-3.5 transition-transform ${
+                            isSigOpen ? 'rotate-180' : ''
+                          }`}
+                          aria-hidden="true"
+                        />
+                      </button>
+                      {isSigOpen && (
+                        <p className="mt-2 border-l border-[#9B123D] pl-3 text-xs leading-relaxed text-[#F4F0EB]">
+                          {item.significance}
+                        </p>
+                      )}
+                    </div>
+                  );
 
                   if (isFeatureSpread) {
                     return (
@@ -140,11 +173,12 @@ export function MusicSection() {
                           {item.theme}
                         </p>
                         <blockquote className="font-editorial mt-3 text-2xl leading-snug text-[#F4F0EB] sm:text-[1.65rem]">
-                          &ldquo;{item.excerpt}&rdquo;
+                          {item.excerpt}
                         </blockquote>
                         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[#B8B2B7]">
                           {item.analysis}
                         </p>
+                        {sigBlock}
                       </div>
                     );
                   }
@@ -159,12 +193,15 @@ export function MusicSection() {
                           {item.theme}
                         </p>
                         <blockquote className="font-editorial mt-2 border-l-2 border-[#9B123D] pl-4 text-xl leading-snug text-[#F4F0EB]">
-                          &ldquo;{item.excerpt}&rdquo;
+                          {item.excerpt}
                         </blockquote>
                       </div>
-                      <p className="text-sm leading-relaxed text-[#B8B2B7] md:col-span-7 md:pt-5">
-                        {item.analysis}
-                      </p>
+                      <div className="md:col-span-7 md:pt-5">
+                        <p className="text-sm leading-relaxed text-[#B8B2B7]">
+                          {item.analysis}
+                        </p>
+                        {sigBlock}
+                      </div>
                     </div>
                   );
                 })}
@@ -177,8 +214,8 @@ export function MusicSection() {
                 Artistic and literary techniques
               </h3>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#B8B2B7]">
-                How the song blends personal storytelling with political persuasion
-                through deliberate poetic craft.
+                Demonstrating how hip-hop verse employs the same close-reading
+                devices taught through canonical poetry and prose.
               </p>
 
               <dl className="mt-8 grid grid-cols-1 gap-x-10 gap-y-6 sm:grid-cols-2">
@@ -194,42 +231,75 @@ export function MusicSection() {
                   </div>
                 ))}
               </dl>
-
-              {/* Dedicated slot for sonic/production observations when confirmed */}
-              {analysis.productionAnalysis ? (
-                <div className="mt-8 bg-[#1C1A1E] p-6">
-                  <h4 className="font-medium text-[#F4F0EB]">
-                    Production and vocal delivery
-                  </h4>
-                  <div className="mt-3 space-y-2 text-sm text-[#B8B2B7]">
-                    {analysis.productionAnalysis.instrumental && (
-                      <p>{analysis.productionAnalysis.instrumental}</p>
-                    )}
-                    {analysis.productionAnalysis.rhythmAndBeat && (
-                      <p>{analysis.productionAnalysis.rhythmAndBeat}</p>
-                    )}
-                    {analysis.productionAnalysis.vocalDelivery && (
-                      <p>{analysis.productionAnalysis.vocalDelivery}</p>
-                    )}
-                    {analysis.productionAnalysis.productionNotes && (
-                      <p>{analysis.productionAnalysis.productionNotes}</p>
-                    )}
-                  </div>
-                </div>
-              ) : (
-                <p className="mt-6 text-xs text-[#B8B2B7]">
-                  Note: Detailed instrumental and beat-level production measurements
-                  remain separate from this lyrical inquiry and will be incorporated
-                  only if added during group revision.
-                </p>
-              )}
             </article>
 
-            {/* 4. Complexities and contradictions */}
+            {/* 4. Musical & Audio Characteristics (explicitly separated supplemental analysis) */}
+            <article id="music-audio" className="scroll-mt-24 border-t border-[#302A30] pt-12">
+              <div className="border border-[#302A30] bg-[#1C1A1E] p-6 sm:p-8">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <p className="text-xs font-medium text-[#E14B73]">
+                    Audio &amp; sonic profile
+                  </p>
+                  <span className="font-meta border border-[#302A30] px-2.5 py-0.5 text-[11px] text-[#B8B2B7]">
+                    Supplemental observable notes
+                  </span>
+                </div>
+                <h3 className="font-display mt-2 text-2xl font-semibold text-[#F4F0EB]">
+                  Beats, sound atmosphere, and vocal delivery
+                </h3>
+                {analysis.productionAnalysis.producers && (
+                  <p className="font-meta mt-2 text-xs text-[#B8B2B7]">
+                    {analysis.productionAnalysis.producers} &middot;{' '}
+                    {analysis.productionAnalysis.releaseDate}
+                  </p>
+                )}
+
+                <dl className="mt-6 grid grid-cols-1 gap-6 border-t border-[#302A30] pt-6 sm:grid-cols-2">
+                  <div>
+                    <dt className="text-xs font-medium text-[#F4F0EB]">
+                      Opening documentary news audio
+                    </dt>
+                    <dd className="mt-1.5 text-sm leading-relaxed text-[#B8B2B7]">
+                      {analysis.productionAnalysis.openingAudio}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs font-medium text-[#F4F0EB]">
+                      Instrumental tone
+                    </dt>
+                    <dd className="mt-1.5 text-sm leading-relaxed text-[#B8B2B7]">
+                      {analysis.productionAnalysis.instrumental}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs font-medium text-[#F4F0EB]">
+                      Rhythmic structure &amp; beat space
+                    </dt>
+                    <dd className="mt-1.5 text-sm leading-relaxed text-[#B8B2B7]">
+                      {analysis.productionAnalysis.rhythmAndBeat}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs font-medium text-[#F4F0EB]">
+                      Vocal delivery &amp; cadence
+                    </dt>
+                    <dd className="mt-1.5 text-sm leading-relaxed text-[#B8B2B7]">
+                      {analysis.productionAnalysis.vocalDelivery}
+                    </dd>
+                  </div>
+                </dl>
+
+                <p className="mt-6 border-l-2 border-[#9B123D] pl-3.5 text-xs leading-relaxed text-[#B8B2B7]">
+                  {analysis.productionAnalysis.scopeNote}
+                </p>
+              </div>
+            </article>
+
+            {/* 5. Complexities and contradictions */}
             <article id="music-complexities" className="scroll-mt-24 border-t border-[#302A30] pt-12">
-              <div className="bg-[#1C1A1E] p-6 sm:p-8">
+              <div className="border-l-2 border-[#9B123D] bg-[#1C1A1E] p-6 sm:p-8">
                 <p className="text-xs font-medium text-[#E14B73]">
-                  Nuance and debate
+                  Nuance and contradictions
                 </p>
                 <h3 className="font-display mt-2 text-2xl font-semibold text-[#F4F0EB]">
                   Complexities of hip-hop
@@ -251,7 +321,7 @@ export function MusicSection() {
               </div>
             </article>
 
-            {/* 5 & 6. Cultural/political & Educational significance */}
+            {/* 6. Cultural/political & Educational significance */}
             <div className="grid grid-cols-1 gap-10 border-t border-[#302A30] pt-12 md:grid-cols-2">
               <article id="music-significance" className="scroll-mt-24">
                 <h3 className="font-display text-xl font-semibold text-[#F4F0EB]">
@@ -268,7 +338,7 @@ export function MusicSection() {
 
               <article id="music-classroom" className="scroll-mt-24">
                 <h3 className="font-display text-xl font-semibold text-[#F4F0EB]">
-                  Classroom and literacy relevance
+                  Educational significance
                 </h3>
                 <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[#B8B2B7]">
                   {analysis.educationalSignificance.map((item, i) => (
@@ -292,7 +362,7 @@ export function MusicSection() {
             href="#media"
             className="group inline-flex items-center gap-2 text-sm font-medium text-[#F4F0EB] transition-colors hover:text-[#E14B73] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E14B73]"
           >
-            <span>Visuals: Explore the visual storytelling</span>
+            <span>Visuals: Explore the 10-frame documentary analysis</span>
             <ArrowRight
               className="h-4 w-4 text-[#E14B73] transition-transform group-hover:translate-x-1"
               aria-hidden="true"

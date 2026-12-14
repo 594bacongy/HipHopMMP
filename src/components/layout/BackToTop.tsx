@@ -21,9 +21,9 @@ export const BackToTop: React.FC = () => {
     <a
       href="#home"
       aria-label="Return to top of page"
-      className="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 px-3.5 py-2.5 bg-[#1C1A1E] border border-[#302A30] hover:border-[#E14B73] text-[#F4F0EB] hover:text-[#E14B73] text-xs font-medium rounded-full transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73]"
+      className="fixed right-6 bottom-6 z-40 inline-flex items-center gap-2 rounded-full border border-[#302A30] bg-[#1C1A1E] px-3.5 py-2.5 text-xs font-medium text-[#F4F0EB] transition-colors hover:border-[#E14B73] hover:text-[#E14B73] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73]"
     >
-      <ArrowUp className="w-3.5 h-3.5" />
+      <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
       <span className="hidden sm:inline">Top</span>
     </a>
   );

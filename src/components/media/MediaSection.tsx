@@ -491,7 +491,7 @@ export function MediaSection() {
                 height={activeFrame.height}
                 unoptimized
                 priority
-                className="max-h-[56vh] w-auto max-w-full object-contain"
+                className="max-h-[48vh] w-auto max-w-full object-contain"
               />
             </div>
 

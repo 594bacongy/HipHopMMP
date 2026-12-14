@@ -7,9 +7,15 @@ import { projectOverview } from '@/data/projectInfo';
 
 export function Hero() {
   return (
-    <section id="top" className="border-b border-[#302A30] bg-[#101012]">
-      {/* Main editorial cover fold — balanced height so primary content fits on standard laptops */}
-      <div className="mx-auto max-w-6xl px-5 pt-10 pb-12 sm:px-8 sm:pt-14 sm:pb-16 lg:pt-16 lg:pb-20">
+    <section
+      id="home"
+      className="relative border-b border-[#302A30] bg-[#101012]"
+    >
+      {/* Legacy #top target compatibility */}
+      <span id="top" className="sr-only" aria-hidden="true" />
+
+      {/* Main editorial cover fold — fits cleanly on standard laptop & projector viewports */}
+      <div className="mx-auto max-w-6xl px-5 pt-10 pb-12 sm:px-8 sm:pt-14 sm:pb-14 lg:pt-16 lg:pb-16">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Editorial Typography Column */}
           <div className="lg:col-span-6">
@@ -17,7 +23,7 @@ export function Hero() {
               {projectOverview.projectLabel}
             </p>
 
-            <h1 className="font-display mt-5 text-4xl leading-[1.04] font-bold tracking-tight text-[#F4F0EB] sm:text-5xl lg:text-[3.5rem]">
+            <h1 className="font-display mt-4 text-4xl leading-[1.04] font-bold tracking-tight text-[#F4F0EB] sm:text-5xl lg:text-[3.5rem]">
               {projectOverview.heroHeadline}
             </h1>
 
@@ -25,16 +31,20 @@ export function Hero() {
               {projectOverview.heroSupportingTitle}
             </p>
 
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#B8B2B7] sm:text-lg">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#F4F0EB] sm:text-lg">
               {projectOverview.heroDescription}
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
+            <p className="mt-3 max-w-xl border-l-2 border-[#9B123D] pl-3.5 text-sm leading-relaxed text-[#B8B2B7]">
+              {projectOverview.heroComplexityNote}
+            </p>
+
+            <div className="mt-7 flex flex-wrap items-center gap-x-7 gap-y-4">
               <a
                 href="#about"
                 className="inline-flex items-center gap-2 rounded-sm bg-[#9B123D] px-6 py-3 text-sm font-medium text-[#F4F0EB] transition-colors hover:bg-[#E14B73] hover:text-[#101012] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E14B73]"
               >
-                Explore our research
+                Explore the project
                 <ArrowDownRight className="h-4 w-4" aria-hidden="true" />
               </a>
 
@@ -51,7 +61,7 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Documentary Photography Column — clean, full-color visual without artificial filters */}
+          {/* Documentary Photography Column — unaltered original color still */}
           <div className="lg:col-span-6">
             <figure className="overflow-hidden border border-[#302A30] bg-[#1C1A1E]">
               <div className="relative aspect-[16/10] w-full overflow-hidden">
@@ -77,9 +87,31 @@ export function Hero() {
           </div>
         </div>
 
+        {/* Research at a Glance — strictly verified scope quantities */}
+        <div className="mt-10 border-t border-[#302A30] pt-7">
+          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+            {projectOverview.researchAtAGlance.map((metric) => (
+              <div
+                key={metric.label}
+                className="border-l border-[#302A30] pl-4"
+              >
+                <p className="font-display text-2xl font-bold text-[#E14B73] sm:text-3xl">
+                  {metric.value}
+                </p>
+                <p className="mt-0.5 text-sm font-medium text-[#F4F0EB]">
+                  {metric.label}
+                </p>
+                <p className="mt-1 text-xs leading-relaxed text-[#B8B2B7]">
+                  {metric.detail}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
         {/* Central Research Question band beneath the hero */}
-        <div className="mt-12 border-t border-[#302A30] pt-8 sm:mt-14 sm:pt-10">
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:items-baseline">
+        <div className="mt-8 border-t border-[#302A30] pt-7">
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-12 md:items-baseline">
             <div className="md:col-span-3">
               <p className="text-sm font-medium text-[#E14B73]">
                 Central research question

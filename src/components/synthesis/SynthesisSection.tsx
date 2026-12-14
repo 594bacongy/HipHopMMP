@@ -8,9 +8,10 @@ export function SynthesisSection() {
   const {
     sectionTitle,
     intro,
-    preliminaryFindings,
-    ongoingNote,
-    individualConclusions,
+    collectiveConclusionAttributionNote,
+    collectiveConclusionParagraphs,
+    synthesizedPillars,
+    limitationsAndCaveats,
     closingStatement,
   } = researchSynthesisData;
 
@@ -18,13 +19,16 @@ export function SynthesisSection() {
     <section
       id="synthesis"
       aria-labelledby="synthesis-heading"
-      className="border-b border-[#302A30] bg-[#1C1A1E] py-16 sm:py-24"
+      className="relative border-b border-[#302A30] bg-[#1C1A1E] py-16 sm:py-24"
     >
+      {/* Target anchor for #conclusion links */}
+      <span id="conclusion" className="sr-only" aria-hidden="true" />
+
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="text-sm font-medium text-[#E14B73]">
-              Research synthesis
+              Final conclusion
             </p>
             <h2
               id="synthesis-heading"
@@ -36,48 +40,54 @@ export function SynthesisSection() {
               {intro}
             </p>
 
-            <p className="mt-6 border-l-2 border-[#9B123D] pl-4 text-sm leading-relaxed text-[#B8B2B7]">
-              {ongoingNote}
-            </p>
+            <div className="mt-6 space-y-3 border-l-2 border-[#9B123D] pl-4">
+              <p className="font-meta text-[11px] text-[#E14B73]">
+                Scope &amp; balanced caveats
+              </p>
+              {limitationsAndCaveats.map((caveat, idx) => (
+                <p key={idx} className="text-xs leading-relaxed text-[#B8B2B7]">
+                  {caveat}
+                </p>
+              ))}
+            </div>
           </div>
 
           <div className="lg:col-span-7">
-            <div className="divide-y divide-[#302A30] border-t border-b border-[#302A30]">
-              {preliminaryFindings.map((finding) => (
+            {/* Group Collective Conclusion Narrative */}
+            <div className="space-y-4 border-b border-[#302A30] pb-8">
+              <p className="font-meta text-xs text-[#E14B73]">
+                {collectiveConclusionAttributionNote}
+              </p>
+              {collectiveConclusionParagraphs.map((paragraph, idx) => (
+                <p
+                  key={idx}
+                  className={
+                    idx === 0
+                      ? 'text-base leading-relaxed text-[#F4F0EB] sm:text-lg'
+                      : 'text-sm leading-relaxed text-[#B8B2B7] sm:text-base'
+                  }
+                >
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+
+            {/* Synthesized Pillars */}
+            <div className="divide-y divide-[#302A30] border-b border-[#302A30]">
+              {synthesizedPillars.map((pillar) => (
                 <div
-                  key={finding.label}
+                  key={pillar.label}
                   className="grid grid-cols-1 gap-2 py-5 sm:grid-cols-12 sm:gap-6"
                 >
                   <h3 className="font-medium text-[#F4F0EB] sm:col-span-4">
-                    {finding.label}
+                    {pillar.label}
                   </h3>
                   <p className="text-sm leading-relaxed text-[#B8B2B7] sm:col-span-8">
-                    {finding.description}
+                    {pillar.description}
                   </p>
                 </div>
               ))}
             </div>
-
-            {individualConclusions.length > 0 && (
-              <div className="mt-8 space-y-4">
-                <h3 className="font-display text-lg font-semibold text-[#F4F0EB]">
-                  Individual group conclusions
-                </h3>
-                {individualConclusions.map((item) => (
-                  <div
-                    key={item.contributor}
-                    className="border-l border-[#302A30] pl-4"
-                  >
-                    <p className="font-meta text-xs text-[#E14B73]">
-                      {item.contributor}
-                    </p>
-                    <p className="mt-1 text-sm leading-relaxed text-[#B8B2B7]">
-                      {item.statement}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            )}
           </div>
         </div>
 
@@ -92,7 +102,7 @@ export function SynthesisSection() {
               href="#sources"
               className="group inline-flex items-center gap-2 text-sm font-medium text-[#F4F0EB] transition-colors hover:text-[#E14B73] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E14B73]"
             >
-              <span>View our research sources and contributors</span>
+              <span>View APA references, AI attribution, and contributors</span>
               <ArrowRight
                 className="h-4 w-4 text-[#E14B73] transition-transform group-hover:translate-x-1"
                 aria-hidden="true"

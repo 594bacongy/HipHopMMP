@@ -1,6 +1,7 @@
 /**
  * Core data models for the Cultural Hip Hop research publication.
- * University of Massachusetts Amherst — Hip Hop Nation and Literacy (EDUC 218).
+ * University of Massachusetts Amherst — College of Education
+ * EDUC 218: Hip Hop Nation Language and Literacy Practices (Fall 2026)
  */
 
 export interface ResearchMethod {
@@ -10,22 +11,44 @@ export interface ResearchMethod {
   contributorNote?: string;
 }
 
+export interface ResearchMetric {
+  value: string;
+  label: string;
+  detail: string;
+}
+
+export interface ThematicSynthesisItem {
+  number: string;
+  title: string;
+  description: string;
+  evidenceConnections: string[];
+}
+
 export interface ProjectOverview {
   title: string;
+  courseCode: string;
+  courseTitle: string;
   course: string;
+  instructor: string;
+  semester: string;
+  college: string;
   institution: string;
+  projectType: string;
+  presentationDates: {
+    inClass: string;
+    conference: string;
+  };
   projectLabel: string;
   heroHeadline: string;
   heroSupportingTitle: string;
   heroDescription: string;
+  heroComplexityNote: string;
   centralResearchQuestion: string;
+  researchAtAGlance: ResearchMetric[];
   abstractSummary: string[];
   methodologyIntro: string;
   approaches: ResearchMethod[];
-  recurringThemes: {
-    title: string;
-    description: string;
-  }[];
+  recurringThemes: ThematicSynthesisItem[];
 }
 
 export interface LyricalInterpretation {
@@ -33,6 +56,7 @@ export interface LyricalInterpretation {
   theme: string;
   excerpt: string;
   analysis: string;
+  significance: string;
 }
 
 export interface LiteraryTechnique {
@@ -41,10 +65,13 @@ export interface LiteraryTechnique {
 }
 
 export interface ProductionAnalysis {
+  producers?: string;
+  releaseDate?: string;
+  openingAudio?: string;
   instrumental?: string;
   rhythmAndBeat?: string;
   vocalDelivery?: string;
-  productionNotes?: string;
+  scopeNote: string;
 }
 
 export interface SongAnalysis {
@@ -64,7 +91,7 @@ export interface SongAnalysis {
     summary: string;
     points: string[];
   };
-  productionAnalysis?: ProductionAnalysis;
+  productionAnalysis: ProductionAnalysis;
   culturalAndPoliticalSignificance: string[];
   educationalSignificance: string[];
   sourceNote: string;
@@ -131,6 +158,8 @@ export interface InterviewQuestion {
 export interface InterviewFinding {
   id: string;
   participantIdentifier: string;
+  schoolLabel: string;
+  stateLabel: string;
   responses: {
     questionId: string;
     response: string;
@@ -144,21 +173,33 @@ export interface InterviewFinding {
   interpretation: string;
 }
 
+export interface ComparativeFinding {
+  title: string;
+  summary: string;
+  detail: string;
+}
+
 export interface InterviewSectionData {
   contributor: string;
   sectionTitle: string;
   intro: string;
-  statusNote: string;
+  completedSummary: string;
+  privacyNote: string;
   questions: InterviewQuestion[];
   findings: InterviewFinding[];
+  comparativeAnalysis: ComparativeFinding[];
+  limitationsNote: string;
 }
 
 export interface AcademicReading {
   id: string;
   author: string;
+  year: string;
   bookTitle: string;
+  publisher: string;
   chapter: string;
   page?: string;
+  pageVerificationFlag?: string;
   quote: string;
   quoteSpeaker: string;
   speakerAttributionNote: string;
@@ -166,10 +207,35 @@ export interface AcademicReading {
   connectionToProject: string[];
 }
 
-export interface ClassroomApplication {
-  subject: string;
+export interface CriticalPedagogyQuestion {
+  number: number;
+  question: string;
+  response: string;
+  projectLink: string;
+}
+
+export interface HipHopElementItem {
+  name: string;
+  coverageStatus: 'Directly studied' | 'Visual multimodal tie-in' | 'Supplemental syllabus context';
+  description: string;
+  relationToProject: string;
+}
+
+export interface GlobalCaseStudy {
+  id: string;
+  regionOrFocus: string;
+  scholarship: string;
+  keyConcept: string;
+  summary: string;
+  connectionToProject: string;
+}
+
+export interface ClassroomRecommendation {
+  title: string;
   focusAreas: string[];
   description: string;
+  academicSkill: string;
+  projectEvidenceLink: string;
 }
 
 export interface EducationSectionData {
@@ -177,8 +243,30 @@ export interface EducationSectionData {
   sectionTitle: string;
   intro: string;
   readings: AcademicReading[];
+  readingsSynthesis: {
+    heading: string;
+    paragraphs: string[];
+  };
+  criticalPedagogy: {
+    heading: string;
+    criticalLiteracyDef: string;
+    criticalPedagogyDef: string;
+    syllabusQuestions: CriticalPedagogyQuestion[];
+  };
+  hipHopElements: {
+    heading: string;
+    intro: string;
+    elements: HipHopElementItem[];
+  };
+  globalHipHop: {
+    heading: string;
+    supplementalNotice: string;
+    intro: string;
+    caseStudies: GlobalCaseStudy[];
+  };
+  classroomSectionHeading: string;
   classroomApplicationsIntro: string;
-  classroomApplications: ClassroomApplication[];
+  classroomRecommendations: ClassroomRecommendation[];
   pedagogicalDisclaimer: string;
 }
 
@@ -190,11 +278,13 @@ export interface IndividualConclusion {
 export interface ResearchSynthesisData {
   sectionTitle: string;
   intro: string;
-  preliminaryFindings: {
+  collectiveConclusionAttributionNote: string;
+  collectiveConclusionParagraphs: string[];
+  synthesizedPillars: {
     label: string;
     description: string;
   }[];
-  ongoingNote: string;
+  limitationsAndCaveats: string[];
   individualConclusions: IndividualConclusion[];
   closingStatement: string;
 }
@@ -204,13 +294,21 @@ export interface Contributor {
   name: string;
   contributions: string[];
   hasConfirmedRole: boolean;
+  verificationNote?: string;
 }
 
 export interface SourceReference {
   id: string;
-  title: string;
-  creatorOrAuthor: string;
-  context: string;
-  url?: string;
+  category: 'Primary Media' | 'Course Scholarship' | 'Group Fieldwork' | 'Supplemental Global & Syllabus' | 'AI Attribution';
+  apaCitation: string;
   usedIn: string;
+  url?: string;
+  verificationFlag?: string;
+}
+
+export interface AiDisclosureData {
+  policyReference: string;
+  disclosureStatement: string;
+  specificUses: string[];
+  verificationStatus: string;
 }

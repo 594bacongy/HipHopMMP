@@ -1,43 +1,50 @@
 import { ResearchSynthesisData } from '@/types';
 
 /**
- * Research Synthesis & Conclusion Data
+ * Completed Collective Conclusion & Research Synthesis Data
  *
- * Add individual team conclusions to `individualConclusions` as each member completes theirs.
+ * Integrates the collective conclusion from the group document (pp. 16–18),
+ * preserving anonymous/collective authorship without inventing unconfirmed
+ * individual attribution.
  */
 export const researchSynthesisData: ResearchSynthesisData = {
-  sectionTitle: 'Emerging Synthesis',
+  sectionTitle: 'Collective Conclusion & Synthesis',
   intro:
-    'Bringing together lyrical analysis, visual documentation, interview design, and course scholarship points toward a shared preliminary finding: hip-hop operates far beyond entertainment when examined through the voices and media that sustain it.',
-  preliminaryFindings: [
+    'Across four complementary angles—song and lyrical analysis, documentary video interpretation, student perspective interviews across Massachusetts and New Jersey, and EDUC 218 course scholarship—our group reached a clear, nuanced conclusion about the role hip-hop can play inside education.',
+  collectiveConclusionAttributionNote:
+    'Collective Group Synthesis (adapted from Group Research Document, pp. 16–18; compiled across group members without altering unattributed group authorship).',
+  collectiveConclusionParagraphs: [
+    'Looking across “The Bigger Picture,” its music video imagery, four high school perspective interviews, and readings by Tricia Rose and Marc Lamont Hill, our research shows that hip-hop holds far deeper intellectual, emotional, and civic substance than commercial stereotypes suggest. Through literary craft, documentary cinematography, and candid personal storytelling, hip-hop gives listeners and students a vocabulary to examine racism, inequality, grief, identity, and collective action.',
+    'Equally important, our interviews show a persistent gap between students’ cultural lives and traditional school classrooms. While participants at Malden, South River, and Barnstable high schools varied in how they preferred to learn—some thriving in collaborative group discussions and others in private reflective writing—all pointed toward greater engagement when assignments connected respectfully to their real experiences and removed fear of peer judgment.',
+    'Bringing hip-hop into education does not mean replacing classic literature or assuming every student connects to hip-hop in the same way. Instead, offering hip-hop alongside canonical texts—paired with critical media literacy, open examination of artistic contradictions, and private reflective space—expands how schools recognize student intelligence and multimodal literacy.',
+  ],
+  synthesizedPillars: [
     {
-      label: 'Personal expression',
+      label: 'Beyond entertainment',
       description:
-        'Gives artists and students a direct language to articulate fear, vulnerability, resilience, and everyday reality.',
+        'Song lyrics, broadcast news audio, and documentary street visuals demonstrate that hip-hop operates as public journalism, historical memory, and social criticism.',
     },
     {
-      label: 'Community identity',
+      label: 'Balanced classroom bridge',
       description:
-        'Builds shared belonging through collective storytelling, visual solidarity, and recognition across lived struggles.',
+        'Connecting lyrics with canonical poetry, history coursework, and private writing prompts helps bridge personal experience and formal academic standards.',
     },
     {
-      label: 'Social & political commentary',
+      label: 'Choice over uniformity',
       description:
-        'Connects personal experiences to institutional issues including policing, inequality, incarceration, and civic participation.',
+        'Interviews remind educators that students differ: combining group dialogue, confidential quickwrites, and choice of cultural texts avoids forcing a single mold.',
     },
     {
-      label: 'Historical & media literacy',
+      label: 'Critical complexity',
       description:
-        'Challenges audiences to read sound, lyrics, protest signs, clothing, and camera framing together across historical contexts.',
-    },
-    {
-      label: 'Educational possibility',
-      description:
-        'Offers English, history, and media classrooms an engaging bridge between students’ lived knowledge and critical inquiry.',
+        'Examining both empowering civic messages and tensions around commercialism, fear, or armed protest develops honest critical thinking rather than shallow praise.',
     },
   ],
-  ongoingNote:
-    'Because interviews and individual group conclusions are still underway, this synthesis remains intentionally open. Final reflections from each team member will be incorporated as fieldwork concludes.',
+  limitationsAndCaveats: [
+    'Qualitative scope: Our four interviews represent insightful student perspectives across three schools in two states, not a comprehensive national survey.',
+    'Realistic educational claims: Our findings identify promising pathways for student engagement, trust, and critical literacy—without claiming experimental proof of higher grades or test scores.',
+    'Traditional academics remain vital: Hip-hop pedagogy expands curriculum choices and analytical entry points alongside, rather than in place of, canonical literature and foundational writing skills.',
+  ],
   individualConclusions: [],
   closingStatement:
     'Hip-hop is not only something we listen to. It is something we can learn from.',
