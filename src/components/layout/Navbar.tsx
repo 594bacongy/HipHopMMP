@@ -13,18 +13,18 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   { id: 'about', href: '#about', label: 'About', observeIds: ['about', 'themes'] },
   { id: 'music', href: '#music', label: 'Music', observeIds: ['music'] },
-  { id: 'media', href: '#media', label: 'Visuals', observeIds: ['media'] },
+  { id: 'media', href: '#media', label: 'Photos & videos', observeIds: ['media'] },
   { id: 'interviews', href: '#interviews', label: 'Interviews', observeIds: ['interviews'] },
   {
     id: 'education',
     href: '#education',
-    label: 'Education',
+    label: 'Literacy',
     observeIds: ['education', 'pedagogy', 'elements', 'global', 'classroom'],
   },
   {
     id: 'synthesis',
     href: '#synthesis',
-    label: 'Synthesis',
+    label: 'Conclusion',
     observeIds: ['synthesis', 'sources', 'team'],
   },
 ];
