@@ -102,7 +102,7 @@ export function SynthesisSection() {
               href="#sources"
               className="group inline-flex items-center gap-2 text-sm font-medium text-[#F4F0EB] transition-colors hover:text-[#E14B73] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E14B73]"
             >
-              <span>View APA references, AI attribution, and contributors</span>
+              <span>View APA references and contributors</span>
               <ArrowRight
                 className="h-4 w-4 text-[#E14B73] transition-transform group-hover:translate-x-1"
                 aria-hidden="true"
