@@ -11,11 +11,22 @@ interface NavItem {
 }
 
 const NAV_ITEMS: NavItem[] = [
-  { id: 'about', href: '#about', label: 'About', observeIds: ['about'] },
-  { id: 'photos', href: '#photos', label: 'Photos', observeIds: ['photos'] },
-  { id: 'videos', href: '#videos', label: 'Videos', observeIds: ['videos'] },
+  { id: 'about', href: '#about', label: 'About', observeIds: ['about', 'themes'] },
+  { id: 'music', href: '#music', label: 'Music', observeIds: ['music'] },
+  { id: 'media', href: '#media', label: 'Visuals', observeIds: ['media'] },
   { id: 'interviews', href: '#interviews', label: 'Interviews', observeIds: ['interviews'] },
-  { id: 'music', href: '#music', label: 'Music analysis', observeIds: ['music'] },
+  {
+    id: 'education',
+    href: '#education',
+    label: 'Education',
+    observeIds: ['education', 'pedagogy', 'elements', 'global', 'classroom'],
+  },
+  {
+    id: 'synthesis',
+    href: '#synthesis',
+    label: 'Synthesis',
+    observeIds: ['synthesis', 'sources', 'team'],
+  },
 ];
 
 export const Navbar: React.FC = () => {
@@ -187,6 +198,38 @@ export const Navbar: React.FC = () => {
                 </a>
               );
             })}
+            <div className="mt-4 flex flex-wrap gap-4 border-t border-[#302A30] pt-4 text-xs text-[#B8B2B7]">
+              <a
+                href="#global"
+                onClick={() => {
+                  setMenuOpen(false);
+                  setActiveId('education');
+                }}
+                className="hover:text-[#E14B73]"
+              >
+                Global Hip-Hop
+              </a>
+              <a
+                href="#classroom"
+                onClick={() => {
+                  setMenuOpen(false);
+                  setActiveId('education');
+                }}
+                className="hover:text-[#E14B73]"
+              >
+                Classroom Guide
+              </a>
+              <a
+                href="#sources"
+                onClick={() => {
+                  setMenuOpen(false);
+                  setActiveId('synthesis');
+                }}
+                className="hover:text-[#E14B73]"
+              >
+                Sources
+              </a>
+            </div>
           </div>
         </nav>
       )}
