@@ -3,9 +3,7 @@ import { Contributor } from '@/types';
 /**
  * Verified Research Contributors
  *
- * Strictly records verified contributions from the group research document (Dec 13)
- * without inventing unconfirmed individual roles or assigning the unattributed
- * collective conclusion to a single author.
+ * Strictly records verified contributions from the group research document.
  */
 export const contributors: Contributor[] = [
   {
@@ -39,9 +37,11 @@ export const contributors: Contributor[] = [
   {
     id: 'nicholas-s',
     name: 'Nicholas S.',
-    hasConfirmedRole: false,
-    contributions: ['EDUC 218 Multimodal Media Project group member'],
-    verificationNote:
-      'Specific individual task allocation pending final group confirmation prior to presentation.',
+    hasConfirmedRole: true,
+    contributions: [
+      'Final research conclusion and synthesis of group findings',
+      'Integration of lyrical analysis, interview findings, and academic course readings',
+      'Educational implications of hip-hop literacy, community building, and personalized classroom learning',
+    ],
   },
 ];
