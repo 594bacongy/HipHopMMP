@@ -58,13 +58,6 @@ export const educationSectionData: EducationSectionData = {
       ],
     },
   ],
-  readingsSynthesis: {
-    heading: 'Connecting Rose and Hill across our research',
-    paragraphs: [
-      'Read together, Tricia Rose (2008) and Marc Lamont Hill (2009) form the theoretical backbone of our project. Rose explains from a cultural-criticism standpoint why emotional honesty in music fosters human solidarity and why dismissing hip-hop as mere entertainment overlooks its intellectual gravity. Hill demonstrates from an ethnographic classroom perspective what happens when educators act on that insight: students like Jay feel less isolated when curricula validate their lived experiences.',
-      'Comparing their scholarship against our original fieldwork sharpens both arguments. In Kellen’s interviews, students reported rarely seeing hip-hop in English classes, yet consistently asked for relevant texts, collaborative dialogue (Interviews 1 & 2), and safe private writing spaces (Interviews 2, 3, & 4). Pairing Hill’s classroom trust with Rose’s critical refusal to romanticize commercial tropes offers an approach where student vulnerability and rigorous critique strengthen one another.',
-    ],
-  },
   criticalPedagogy: {
     heading: 'Critical literacy & critical pedagogy in practice',
     criticalLiteracyDef:

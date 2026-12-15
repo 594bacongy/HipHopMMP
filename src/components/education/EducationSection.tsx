@@ -18,7 +18,6 @@ export function EducationSection() {
     sectionTitle,
     intro,
     readings,
-    readingsSynthesis,
     criticalPedagogy,
     hipHopElements,
     globalHipHop,
@@ -140,23 +139,6 @@ export function EducationSection() {
               </div>
             </article>
           ))}
-
-          {/* Theoretical Synthesis of Both Readings */}
-          <div className="border-l-2 border-[#9B123D] bg-[#1C1A1E] p-6 sm:p-8">
-            <p className="text-xs font-medium text-[#E14B73]">
-              Theoretical synthesis
-            </p>
-            <h3 className="font-display mt-2 text-xl font-semibold text-[#F4F0EB] sm:text-2xl">
-              {readingsSynthesis.heading}
-            </h3>
-            <div className="mt-4 grid grid-cols-1 gap-6 md:grid-cols-2">
-              {readingsSynthesis.paragraphs.map((p, idx) => (
-                <p key={idx} className="text-sm leading-relaxed text-[#B8B2B7]">
-                  {p}
-                </p>
-              ))}
-            </div>
-          </div>
         </div>
 
         {/* 2. Critical Literacy & Critical Pedagogy (Syllabus 4 Questions) */}

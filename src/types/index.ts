@@ -243,10 +243,6 @@ export interface EducationSectionData {
   sectionTitle: string;
   intro: string;
   readings: AcademicReading[];
-  readingsSynthesis: {
-    heading: string;
-    paragraphs: string[];
-  };
   criticalPedagogy: {
     heading: string;
     criticalLiteracyDef: string;
