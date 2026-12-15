@@ -20,7 +20,7 @@ export const songAnalyses: SongAnalysis[] = [
     introduction:
       'Released on June 12, 2020 amid nationwide uprisings over the killings of George Floyd and Breonna Taylor, Lil Baby’s “The Bigger Picture” illustrates how a mainstream hip-hop record can operate far beyond entertainment. Combining first-person memory with public critique, the track links lived experience to systemic inequality, policing, incarceration, community solidarity, and political participation.',
     overallMessage: [
-      'Demonstrates that hip-hop extends beyond commercial entertainment to serve as a platform for political expression, social criticism, and public education—revealing issues rooted across institutions rather than isolated moments.',
+      'Demonstrates that hip-hop extends beyond commercial entertainment to serve as a platform for political expression, social criticism, and public education, revealing issues rooted across institutions rather than isolated moments.',
       'Connects personal lived experiences directly to systemic social problems, including racial inequality, police brutality, incarceration, and environmental pressures shaped by neighborhood inequality.',
       'Recognizes the urgency of collective action and social responsibility while remaining candid about how gradual and difficult lasting societal change is.',
       'Models how an artist can redirect mainstream visibility and cultural influence toward community advocacy and civic participation.',
@@ -33,7 +33,7 @@ export const songAnalyses: SongAnalysis[] = [
         analysis:
           'Reframes racial injustice not merely as isolated conflict between individuals or racial groups, but as a deeper structural condition embedded across institutions and everyday life.',
         significance:
-          'Challenges listeners—and classrooms—to examine underlying systems rather than treating protests as disconnected incidents.',
+          'Challenges listeners and classrooms to examine underlying systems rather than treating protests as disconnected incidents.',
       },
       {
         id: 'environmental-influence',
@@ -49,7 +49,7 @@ export const songAnalyses: SongAnalysis[] = [
         theme: '3. Fear and psychological responses to law enforcement',
         excerpt: '“I see blue lights, I get scared and start runnin’”',
         analysis:
-          'Captures the lasting emotional and psychological toll of negative interactions with police—persisting even after achieving wealth and commercial fame.',
+          'Captures the lasting emotional and psychological toll of negative interactions with police, which persists even after achieving wealth and commercial fame.',
         significance:
           'Demonstrates how trauma operates across time and class boundaries, anchoring political critique in bodily vulnerability.',
       },
@@ -60,7 +60,7 @@ export const songAnalyses: SongAnalysis[] = [
         analysis:
           'Marks an explicit shift toward public accountability: recognizing that wide reach brings a responsibility to address community struggle rather than remain silent.',
         significance:
-          'Illustrates critical agency—an artist choosing to repurpose commercial visibility as a civic platform.',
+          'Illustrates critical agency through an artist’s choice to repurpose commercial visibility as a civic platform.',
       },
       {
         id: 'knowledge-and-education',
@@ -152,7 +152,7 @@ export const songAnalyses: SongAnalysis[] = [
       rhythmAndBeat:
         'Uses a steady, stripped-back trap drum cadence that leaves spacious headroom for spoken-word clarity and rhythmic emphasis.',
       vocalDelivery:
-        'Delivered in an unhurried, direct, conversational cadence devoid of boastful vocal gloss—mirroring solemn testimonial storytelling while building urgency across the chorus.',
+        'Delivered in an unhurried, direct, conversational cadence devoid of boastful vocal gloss, mirroring solemn testimonial storytelling while building urgency across the chorus.',
       scopeNote:
         'Gap note & supplemental attribution: While Roy K.’s primary PDF analysis focused on lyrics and visual cinematography, the observable audio summary above integrates verified recording credits and sonic listening observations without fabricating unverified key signatures, tempo/BPM measurements, or sample clearances.',
     },

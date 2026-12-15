@@ -13,7 +13,7 @@ export const visualEssay: VisualEssay = {
     'Music videos do not simply illustrate lyrics; they construct arguments through framing, color, gesture, clothing, and public space. Alongside the track’s audio and verse, the visuals in “The Bigger Picture” turn street demonstrations, protest signs, and everyday communities into a documentary record.',
   youtubeId: '_VDGysJGNoI',
   youtubeUrl: 'https://www.youtube.com/watch?v=_VDGysJGNoI',
-  videoCaption: 'Lil Baby, “The Bigger Picture” — Official Music Video (2020).',
+  videoCaption: 'Lil Baby, “The Bigger Picture,” Official Music Video (2020).',
   groups: [
     {
       id: 'solidarity-and-identity',
@@ -105,7 +105,7 @@ export const visualEssay: VisualEssay = {
       height: 1139,
       alt: 'Color frame showing Atlanta Police patrol vehicles parked along a city street with uniformed officers standing together near the intersection.',
       caption:
-        'Uniformed officers and patrol vehicles establish institutional authority in everyday urban space—establishing police presence without independently depicting police brutality.',
+        'Uniformed officers and patrol vehicles establish institutional authority in everyday urban space, establishing police presence without independently depicting police brutality.',
       analysisPoints: [
         'Police cruisers and uniformed officers visually represent institutional state authority.',
         'Grounds the song’s lyrics about law enforcement in recognizable, everyday city intersections.',
@@ -168,7 +168,7 @@ export const visualEssay: VisualEssay = {
         'Raised fists, protective gear, and firearms evoke visual traditions of organized resistance and self-defense.',
         'The low camera angle visually conveys resolve, strength, and collective authority.',
         'Connects directly to lyrical themes addressing fear, personal protection, and survival.',
-        'Introduces the real complexities within protest movements—specifically the tension between peaceful demonstration and armed self-protection.',
+        'Introduces the real complexities within protest movements, specifically the tension between peaceful demonstration and armed self-protection.',
         'Provides space to examine differing philosophies of political resistance from an analytical perspective.',
       ],
       sourceAttribution: 'Lil Baby, The Bigger Picture, official music video (2020).',
@@ -279,7 +279,7 @@ export const visualEssay: VisualEssay = {
     multimodalLiteracy: {
       heading: 'Why multimodal literacy matters',
       body: [
-        'Traditional schooling often treats printed prose as the primary—or only—legitimate way to express complex ideas. Yet “The Bigger Picture” demonstrates that knowledge, critique, and historical memory move simultaneously across spoken lyrics, instrumental tone, camera framing, clothing, signage, and shared public space.',
+        'Traditional schooling often treats printed prose as the primary or only legitimate way to express complex ideas. Yet “The Bigger Picture” demonstrates that knowledge, critique, and historical memory move simultaneously across spoken lyrics, instrumental tone, camera framing, clothing, signage, and shared public space.',
         'Reading hip-hop through multimodal literacy trains students and viewers to analyze how sound, image, language, and media framing combine to shape public understanding.',
       ],
     },

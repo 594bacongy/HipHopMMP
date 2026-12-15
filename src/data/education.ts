@@ -12,13 +12,13 @@ export const educationSectionData: EducationSectionData = {
   contributor: 'Sophia S.',
   sectionTitle: 'Why Hip Hop Belongs in the Classroom',
   intro:
-    'Bringing hip-hop into academic spaces does not mean abandoning traditional literature or forcing a single genre on every student. Grounded in Sophia S.’s connections to Tricia Rose and Marc Lamont Hill—and aligned with the EDUC 218 critical pedagogy framework—this section shows how culturally responsive teaching builds academic rigor through lived experience, critical questioning, and multimodal inquiry.',
+    'Bringing hip-hop into academic spaces does not mean abandoning traditional literature or forcing a single genre on every student. Grounded in Sophia S.’s connections to Tricia Rose and Marc Lamont Hill and aligned with the EDUC 218 critical pedagogy framework, this section shows how culturally responsive teaching builds academic rigor through lived experience, critical questioning, and multimodal inquiry.',
   readings: [
     {
       id: 'tricia-rose-hip-hop-wars',
       author: 'Tricia Rose',
       year: '2008',
-      bookTitle: 'The Hip Hop Wars: What We Talk About When We Talk About Hip Hop—and Why It Matters',
+      bookTitle: 'The Hip Hop Wars: What We Talk About When We Talk About Hip Hop and Why It Matters',
       publisher: 'BasicCivitas Books',
       chapter: 'Chapter 12',
       page: '264',
@@ -28,7 +28,7 @@ export const educationSectionData: EducationSectionData = {
       speakerAttributionNote:
         'Tricia Rose, The Hip Hop Wars (2008), Chapter 12, p. 264',
       interpretation:
-        'Applying hip-hop literacy in classrooms allows students to examine both themselves and their broader communities. Rather than discarding hip-hop because mainstream commercial markets frequently amplify violence or stereotypes, Rose argues that artistic vulnerability invites shared recognition and empathy—giving students a critical lens to link personal struggle to historical and contemporary social structures.',
+        'Applying hip-hop literacy in classrooms allows students to examine both themselves and their broader communities. Rather than discarding hip-hop because mainstream commercial markets frequently amplify violence or stereotypes, Rose argues that artistic vulnerability invites shared recognition and empathy, giving students a critical lens to link personal struggle to historical and contemporary social structures.',
       connectionToProject: [
         'Illuminates why Lil Baby’s open expression of fear (“I see blue lights, I get scared and start runnin’”), trauma, and civic responsibility in “The Bigger Picture” resonates across audiences rather than registering merely as commercial spectacle.',
         'Challenges commercial caricatures of hip-hop by pairing cultural advocacy with candid examination of the contradictions inside the music itself.',
@@ -68,7 +68,7 @@ export const educationSectionData: EducationSectionData = {
   criticalPedagogy: {
     heading: 'Critical literacy & critical pedagogy in practice',
     criticalLiteracyDef:
-      'Critical literacy trains students to read all texts—lyrics, poems, photographs, news clips, and school textbooks—by asking who speaks, how framing shapes meaning, and whose power or lived conditions are represented or erased.',
+      'Critical literacy trains students to read all texts, including lyrics, poems, photographs, news clips, and school textbooks, by asking who speaks, how framing shapes meaning, and whose power or lived conditions are represented or erased.',
     criticalPedagogyDef:
       'Critical pedagogy invites learners to treat their own cultural knowledge as a starting point for inquiry while subjecting both personal experience and dominant narratives to collective questioning.',
     syllabusQuestions: [
@@ -77,7 +77,7 @@ export const educationSectionData: EducationSectionData = {
         question:
           'How can language be used to resist, redefine, and possibly reverse the perpetuation of existing power relations?',
         response:
-          'In “The Bigger Picture,” wordplay such as “I won’t take the stand, but I’ll take a stand for what I believe” reclaims courtroom vocabulary to assert moral agency—pairing news audio and personal testimony to question unequal policing rather than passively accepting headlines.',
+          'In “The Bigger Picture,” wordplay such as “I won’t take the stand, but I’ll take a stand for what I believe” reclaims courtroom vocabulary to assert moral agency while pairing news audio and personal testimony to question unequal policing rather than passively accepting headlines.',
         projectLink: 'Music analysis & lyrical readings',
       },
       {
@@ -93,7 +93,7 @@ export const educationSectionData: EducationSectionData = {
         question:
           'How do we acknowledge previous student experience as legitimate content and challenge it at the same time?',
         response:
-          'Validating students’ attachment to hip-hop does not mean accepting every lyric uncritically. Examining Lil Baby’s own tension between past street verses, nuanced police critique, and voting advocacy—alongside Image 6’s contrast of peaceful protest and armed self-defense—lets students examine complexity with evidence.',
+          'Validating students’ attachment to hip-hop does not mean accepting every lyric uncritically. Examining Lil Baby’s own tension between past street verses, nuanced police critique, and voting advocacy alongside Image 6’s contrast of peaceful protest and armed self-defense lets students examine complexity with evidence.',
         projectLink: 'Complexities of hip-hop & Image 6 analysis',
       },
       {
@@ -109,7 +109,7 @@ export const educationSectionData: EducationSectionData = {
   hipHopElements: {
     heading: 'Hip-hop’s five cultural elements & ways of being',
     intro:
-      'In EDUC 218, hip-hop is studied not simply as recorded rap music, but as five interconnected cultural elements—ways of knowing, doing, and being that turn lived social conditions into disciplined art and community practice.',
+      'In EDUC 218, hip-hop is studied not simply as recorded rap music, but as five interconnected cultural elements. These ways of knowing, doing, and being turn lived social conditions into disciplined art and community practice.',
     elements: [
       {
         name: 'Overstanding (Knowledge & Hip-Hop Wisdom)',
@@ -148,7 +148,7 @@ export const educationSectionData: EducationSectionData = {
   globalHipHop: {
     heading: 'Global Hip-Hop: Localizing cultural practices worldwide',
     supplementalNotice:
-      'Supplemental Syllabus Context — Note: While our group’s original interviews and song study examine U.S. contexts (Massachusetts, New Jersey, and Atlanta), this section integrates verified EDUC 218 course readings to connect our findings to the Global Hip Hop Nation (GHHN).',
+      'Supplemental Syllabus Context. Note: While our group’s original interviews and song study examine U.S. contexts (Massachusetts, New Jersey, and Atlanta), this section integrates verified EDUC 218 course readings to connect our findings to the Global Hip Hop Nation (GHHN).',
     intro:
       'Hip-hop originated in African American, Afro-Caribbean, and Latinx youth communities in the South Bronx, yet it has become a global movement not because international youth passively copy American media, but because local communities adapt hip-hop’s aesthetic and critical literacy to confront their own histories, languages, and inequalities.',
     caseStudies: [
@@ -168,27 +168,27 @@ export const educationSectionData: EducationSectionData = {
         scholarship: 'Osumare (2007), The Africanist Aesthetic in Global Hip-Hop',
         keyConcept: 'Connective marginalities',
         summary:
-          'Defines “connective marginalities” as the shared resonance marginalized youth recognize across geographic borders—linking African diasporic musical traditions (call-and-response, polyrhythm, kinetic storytelling) to local struggles against racism, class exclusion, or displacement.',
+          'Defines “connective marginalities” as the shared resonance marginalized youth recognize across geographic borders, linking African diasporic musical traditions (call-and-response, polyrhythm, kinetic storytelling) to local struggles against racism, class exclusion, or displacement.',
         connectionToProject:
-          'Deepens Tricia Rose’s and Jay’s (Hill, Ch. 4) insights on vulnerability and shared struggle—extending “it’s not just you” from an American classroom to a global network of youth expression.',
+          'Deepens Tricia Rose’s and Jay’s (Hill, Ch. 4) insights on vulnerability and shared struggle, extending “it’s not just you” from an American classroom to a global network of youth expression.',
       },
       {
         id: 'south-africa-case',
-        regionOrFocus: 'South Africa — Cape Flats Youth Organizing',
+        regionOrFocus: 'South Africa: Cape Flats Youth Organizing',
         scholarship: 'Magubane (2006) & Black Noise / Heal the Hood (Course Syllabus Week 11)',
         keyConcept: 'Post-apartheid civic education & youth workshops',
         summary:
           'On Cape Town’s Cape Flats, pioneering crew Black Noise and founder Emile YX?’s nonprofit Heal the Hood paired emceeing, breaking, and community education to confront post-apartheid spatial segregation, poverty, and youth violence.',
         connectionToProject:
-          'Demonstrates how hip-hop functions simultaneously as grassroots activism and alternative education—echoing the civic engagement photographed in Images 2, 4, and 10.',
+          'Demonstrates how hip-hop functions simultaneously as grassroots activism and alternative education, echoing the civic engagement photographed in Images 2, 4, and 10.',
       },
       {
         id: 'japan-case',
-        regionOrFocus: 'Japan — Genba Globalism in Tokyo',
+        regionOrFocus: 'Japan: Genba Globalism in Tokyo',
         scholarship: 'Condry (2006), Hip-Hop Japan (Course Syllabus Week 12)',
         keyConcept: 'Genba (“actual site”) cultural production',
         summary:
-          'Shows that hip-hop took root in Japan not solely through corporate export, but in genba—late-night clubs and studios where Japanese emcees reworked rap rhythms into Japanese syntax to address local school pressures, employment insecurity, and youth alienation.',
+          'Shows that hip-hop took root in Japan not solely through corporate export, but in genba, the late-night clubs and studios where Japanese emcees reworked rap rhythms into Japanese syntax to address local school pressures, employment insecurity, and youth alienation.',
         connectionToProject:
           'Confirms Interview 4’s insight from another angle: meaningful literacy takes root in local spaces where young people actively remake culture rather than passively consuming distant norms.',
       },
@@ -202,7 +202,7 @@ export const educationSectionData: EducationSectionData = {
       title: '1. Lyrical Analysis as Close Reading',
       focusAreas: ['Metaphor', 'Symbolism', 'Repetition', 'Wordplay'],
       description:
-        'Guide students to annotate a song verse line-by-line just like formal poetry—unpacking double meanings (“take the stand”), juxtaposition, and structural arguments backed by textual evidence.',
+        'Guide students to annotate a song verse line by line just like formal poetry, unpacking double meanings (“take the stand”), juxtaposition, and structural arguments backed by textual evidence.',
       academicSkill: 'Evidence-based textual analysis & rhetorical awareness',
       projectEvidenceLink: 'Roy K.’s analysis of “The Bigger Picture” (7 interpretations)',
     },
@@ -234,7 +234,7 @@ export const educationSectionData: EducationSectionData = {
       title: '5. Collaborative Seminar Discussion',
       focusAreas: ['Small Group Inquiry', 'Perspective Taking', 'Structured Debate'],
       description:
-        'Pair quiet writing with small-group problem solving where students weigh artistic contradictions—such as tension between peaceful demonstration and self-defense or commercialism vs. activism.',
+        'Pair quiet writing with small-group problem solving where students weigh artistic contradictions, such as the tension between peaceful demonstration and self-defense or between commercialism and activism.',
       academicSkill: 'Collaborative reasoning & respectful disagreement',
       projectEvidenceLink: 'Preferences expressed in Interviews 1 & 2; Complexities analysis',
     },
@@ -242,11 +242,11 @@ export const educationSectionData: EducationSectionData = {
       title: '6. Student Choice & Cultural Opt-In',
       focusAreas: ['Text Choice', 'Multiple Genres', 'Non-Coercive Design'],
       description:
-        'Offer hip-hop as one serious analytical pathway alongside rock, folk, journalism, visual art, or traditional literature—ensuring students never feel forced into a single assumed taste.',
+        'Offer hip-hop as one serious analytical pathway alongside rock, folk, journalism, visual art, or traditional literature, ensuring students never feel forced into a single assumed taste.',
       academicSkill: 'Self-directed inquiry & inclusive classroom agency',
       projectEvidenceLink: 'Interview 4 & Collective Conclusion caution against one-size-fits-all pedagogy',
     },
   ],
   pedagogicalDisclaimer:
-    'Scope & rigor note: Because our qualitative interview sample includes four participants and our group did not run controlled classroom experiments, these practices represent informed educational possibilities for increasing engagement and critical thinking—not guaranteed claims of standardized test gains.',
+    'Scope and rigor note: Because our qualitative interview sample includes four participants and our group did not run controlled classroom experiments, these practices represent informed educational possibilities for increasing engagement and critical thinking, not guaranteed claims of standardized test gains.',
 };

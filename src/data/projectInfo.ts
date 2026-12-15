@@ -16,7 +16,7 @@ export const projectOverview: ProjectOverview = {
   projectType: 'Final Multimodal Media Project (MMP)',
   presentationDates: {
     inClass: 'December 15, 2026',
-    conference: 'College of Education Research Showcase / TECS / LLC Conference — December 16, 2026',
+    conference: 'College of Education Research Showcase / TECS / LLC Conference, December 16, 2026',
   },
   projectLabel:
     'University of Massachusetts Amherst · College of Education · EDUC 218 (Fall 2026)',
@@ -25,9 +25,9 @@ export const projectOverview: ProjectOverview = {
   heroDescription:
     'Hip-hop is a cultural movement where communities communicate lived experience, build belonging, critique inequality, and practice multiple forms of literacy. Our Multimodal Media Project examines how culturally grounded music, visuals, and student perspectives can strengthen classroom engagement without sacrificing academic rigor.',
   heroComplexityNote:
-    'This research explores both the educational promise and the real complexities of bringing hip-hop into schools—recognizing that students engage with culture differently and no single genre speaks for everyone.',
+    'This research explores both the educational promise and the real complexities of bringing hip-hop into schools while recognizing that students engage with culture differently and no single genre speaks for everyone.',
   centralResearchQuestion:
-    'How can hip-hop bridge students’ lived experiences and formal academic learning—while honoring critical reflection, diverse voices, and multiple forms of literacy?',
+    'How can hip-hop bridge students’ lived experiences and formal academic learning while honoring critical reflection, diverse voices, and multiple forms of literacy?',
   researchAtAGlance: [
     {
       value: '4',
@@ -51,7 +51,7 @@ export const projectOverview: ProjectOverview = {
     },
   ],
   abstractSummary: [
-    'Traditional school curricula often overlook the intellectual, artistic, and civic depth of hip-hop, reducing it to commercial entertainment. Yet for millions of young people, hip-hop operates as a living literacy practice—one that weaves together personal narrative, poetic craft, political critique, and visual storytelling.',
+    'Traditional school curricula often overlook the intellectual, artistic, and civic depth of hip-hop, reducing it to commercial entertainment. Yet for millions of young people, hip-hop operates as a living literacy practice that weaves together personal narrative, poetic craft, political critique, and visual storytelling.',
     'Completed for EDUC 218 at UMass Amherst, our group research pairs close textual and cinematographic analysis of Lil Baby’s “The Bigger Picture” (2020) with four original high school perspective interviews across Massachusetts and New Jersey and core course scholarship by Tricia Rose and Marc Lamont Hill.',
     'Rather than arguing that hip-hop should replace canonical literature or be required uniformly for every student, our findings demonstrate how offering hip-hop alongside traditional coursework helps students examine complex social realities, practice analytical rigor, and connect school writing to lived life.',
   ],

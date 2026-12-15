@@ -52,7 +52,7 @@ export function AboutSection() {
           </div>
         </div>
 
-        {/* Five completed research components — restrained ruled editorial list */}
+        {/* Five completed research components in a restrained ruled editorial list */}
         <div className="mt-16 border-t border-[#302A30] pt-12 sm:mt-20 sm:pt-14">
           <div className="max-w-2xl">
             <h3 className="font-display text-2xl font-semibold tracking-tight text-[#F4F0EB]">

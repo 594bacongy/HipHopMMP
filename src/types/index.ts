@@ -1,6 +1,6 @@
 /**
  * Core data models for the Cultural Hip Hop research publication.
- * University of Massachusetts Amherst — College of Education
+ * University of Massachusetts Amherst, College of Education
  * EDUC 218: Hip Hop Nation Language and Literacy Practices (Fall 2026)
  */
 

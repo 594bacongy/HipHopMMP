@@ -226,7 +226,7 @@ export function MediaSection() {
           </p>
         </header>
 
-        {/* Featured music video embed — non-autoplaying, responsive 16:9 */}
+        {/* Featured music video embed: non-autoplaying, responsive 16:9 */}
         <div
           id="featured-video"
           className="mt-12 scroll-mt-24 border border-[#302A30] bg-[#101012] p-4 sm:p-6"
@@ -481,7 +481,7 @@ export function MediaSection() {
               </div>
             </div>
 
-            {/* Clean full-size image — direct unoptimized rendering with explicit dimensions so flex never collapses it */}
+            {/* Clean full-size image with direct unoptimized rendering and explicit dimensions so flex never collapses it */}
             <div className="flex shrink-0 items-center justify-center bg-[#101012] p-2 sm:p-4">
               <Image
                 key={activeFrame.id}

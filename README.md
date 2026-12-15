@@ -1,4 +1,4 @@
-# Cultural Hip Hop — Digital Research Platform
+# Cultural Hip Hop: Digital Research Platform
 
 > **EDUC 218: Hip Hop Nation Language and Literacy Practices**  
 > **University of Massachusetts Amherst**  

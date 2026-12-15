@@ -116,7 +116,7 @@ export function MusicSection() {
               </div>
             </article>
 
-            {/* 2. Lyrical analysis — 7 thematic interpretations */}
+            {/* 2. Lyrical analysis with 7 thematic interpretations */}
             <article id="music-lyrics" className="scroll-mt-24 border-t border-[#302A30] pt-12">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="font-display text-2xl font-semibold text-[#F4F0EB]">

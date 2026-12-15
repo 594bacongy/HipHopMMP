@@ -31,7 +31,7 @@ export const interviewSectionData: InterviewSectionData = {
       question:
         'What assignments help you feel more engaged and connected in English classes?',
       inquiryFocus:
-        'Identifies classroom formats—from group collaboration and opinion essays to free writing—that sustain authentic student investment.',
+        'Identifies classroom formats, from group collaboration and opinion essays to free writing, that sustain authentic student investment.',
     },
     {
       id: 'q3',
@@ -57,12 +57,12 @@ export const interviewSectionData: InterviewSectionData = {
         {
           questionId: 'q2',
           response:
-            'Felt most engaged during opinion-driven writing assignments and group problem-solving discussions—preferring shorter analytical prompts and collective interpretation over multi-page formal essays.',
+            'Felt most engaged during opinion-driven writing assignments and group problem-solving discussions, preferring shorter analytical prompts and collective interpretation over multi-page formal essays.',
         },
         {
           questionId: 'q3',
           response:
-            'Answered yes—specifically favoring brief five-minute continuous “quickwrites” without worrying about polish. Was comfortable either sharing with a teacher or keeping writing private, depending on the prompt.',
+            'Answered yes, specifically favoring brief five-minute continuous “quickwrites” without worrying about polish. Was comfortable either sharing with a teacher or keeping writing private, depending on the prompt.',
         },
       ],
       selectedQuotes: [
@@ -85,12 +85,12 @@ export const interviewSectionData: InterviewSectionData = {
         {
           questionId: 'q2',
           response:
-            'Most engaged when working collaboratively in peer groups—discussing assigned texts, projects, and multiple viewpoints aloud rather than completing solo assignments quietly at a desk.',
+            'Most engaged when working collaboratively in peer groups, discussing assigned texts, projects, and multiple viewpoints aloud rather than completing solo assignments quietly at a desk.',
         },
         {
           questionId: 'q3',
           response:
-            'Answered yes—explaining that keeping short reflective writing private between student and teacher creates a foundation of trust and mutual understanding without fear of classmate scrutiny.',
+            'Answered yes, explaining that keeping short reflective writing private between student and teacher creates a foundation of trust and mutual understanding without fear of classmate scrutiny.',
         },
       ],
       selectedQuotes: [
@@ -113,7 +113,7 @@ export const interviewSectionData: InterviewSectionData = {
         {
           questionId: 'q2',
           response:
-            'Described “free writes” as the single most engaging English assignment—allowing students to choose topics reflecting their actual feelings and interests without performance pressure.',
+            'Described “free writes” as the single most engaging English assignment because they allow students to choose topics that reflect their actual feelings and interests without performance pressure.',
         },
         {
           questionId: 'q3',
@@ -146,21 +146,21 @@ export const interviewSectionData: InterviewSectionData = {
         {
           questionId: 'q3',
           response:
-            'Responded strongly yes—recounting high school social anxiety over being called on or judged by peers, which previously led them to write “the most shared opinion” just to fit in. Emphasized that private teacher-only writing removes peer pressure, cultivates independent thought, and encourages deeper self-reflection.',
+            'Responded strongly yes, recounting high school social anxiety over being called on or judged by peers, which previously led them to write “the most shared opinion” just to fit in. Emphasized that private teacher-only writing removes peer pressure, cultivates independent thought, and encourages deeper self-reflection.',
         },
       ],
       selectedQuotes: [
-        'Recalled avoiding personal honesty under peer scrutiny by writing what seemed like “the most shared opinion”—making private teacher-only writing vital for independent critical thinking.',
+        'Recalled avoiding personal honesty under peer scrutiny by writing what seemed like “the most shared opinion,” which makes private teacher-only writing vital for independent critical thinking.',
       ],
       interpretation:
-        'Provides crucial evidence linking social anxiety, conformity pressure, and classroom disengagement—showing why private reflective writing can protect intellectual honesty for quieter or anxious students.',
+        'Provides crucial evidence linking social anxiety, conformity pressure, and classroom disengagement, showing why private reflective writing can protect intellectual honesty for quieter or anxious students.',
     },
   ],
   comparativeAnalysis: [
     {
       title: 'Limited direct hip-hop instruction (with elective/history nuances)',
       summary:
-        'None of the four participants completed a core English literature class centered on hip-hop—though curricula varied subtly rather than excluding it identically.',
+        'None of the four participants completed a core English literature class centered on hip-hop, though curricula varied subtly rather than excluding it identically.',
       detail:
         'Participants at South River (NJ) and Barnstable (MA) had no direct hip-hop coursework, though two interviewees noted optional electives existed (Malden’s hip-hop literature course taken by peers; South River’s elective option), and Interview 1 learned hip-hop’s cultural/political history since the 1970s inside history class.',
     },
@@ -174,7 +174,7 @@ export const interviewSectionData: InterviewSectionData = {
     {
       title: 'Distinct learning preferences: collaborative vs. reflective',
       summary:
-        'Students do not all learn the same way—making flexible pedagogy essential.',
+        'Students do not all learn the same way, which makes flexible pedagogy essential.',
       detail:
         'Interviews 1 and 2 thrived in group discussion and collaborative problem-solving, whereas Interview 3 and Interview 4 prioritized individual free writing and low-anxiety reflection. A healthy classroom balances communal dialogue with private thinking.',
     },
@@ -183,7 +183,7 @@ export const interviewSectionData: InterviewSectionData = {
       summary:
         'Every participant viewed brief reflective writing positively, while differing on privacy boundaries.',
       detail:
-        'Participants agreed that short private or teacher-only prompts reduce social performance anxiety, prevent self-censorship (“writing the most shared opinion”), and help teachers understand who students are—while Interview 1 noted privacy can be optional.',
+        'Participants agreed that short private or teacher-only prompts reduce social performance anxiety, prevent self-censorship (“writing the most shared opinion”), and help teachers understand who students are, although Interview 1 noted that privacy can be optional.',
     },
   ],
   limitationsNote:

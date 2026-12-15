@@ -14,7 +14,7 @@ export function Hero() {
       {/* Legacy #top target compatibility */}
       <span id="top" className="sr-only" aria-hidden="true" />
 
-      {/* Main editorial cover fold — fits cleanly on standard laptop & projector viewports */}
+      {/* Main editorial cover fold that fits cleanly on standard laptop and projector viewports */}
       <div className="mx-auto max-w-6xl px-5 pt-10 pb-12 sm:px-8 sm:pt-14 sm:pb-14 lg:pt-16 lg:pb-16">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Editorial Typography Column */}
@@ -61,7 +61,7 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Documentary Photography Column — unaltered original color still */}
+          {/* Documentary photography column with an unaltered original color still */}
           <div className="lg:col-span-6">
             <figure className="overflow-hidden border border-[#302A30] bg-[#1C1A1E]">
               <div className="relative aspect-[16/10] w-full overflow-hidden">
@@ -87,7 +87,7 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Research at a Glance — strictly verified scope quantities */}
+        {/* Research at a glance with strictly verified scope quantities */}
         <div className="mt-10 border-t border-[#302A30] pt-7">
           <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
             {projectOverview.researchAtAGlance.map((metric) => (

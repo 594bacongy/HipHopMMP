@@ -28,7 +28,7 @@ export const sourceReferences: SourceReference[] = [
     id: 'rose-hip-hop-wars-2008',
     category: 'Course Scholarship',
     apaCitation:
-      'Rose, T. (2008). The Hip Hop wars: What we talk about when we talk about Hip Hop—and why it matters. BasicCivitas Books. (Chapter 12, p. 264).',
+      'Rose, T. (2008). The Hip Hop wars: What we talk about when we talk about Hip Hop and why it matters. BasicCivitas Books. (Chapter 12, p. 264).',
     usedIn: 'Themes & Education (Course Readings)',
   },
   {
