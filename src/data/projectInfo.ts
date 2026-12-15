@@ -20,7 +20,7 @@ export const projectOverview: ProjectOverview = {
   },
   projectLabel:
     'University of Massachusetts Amherst · College of Education · EDUC 218 (Fall 2026)',
-  heroHeadline: 'More than music.',
+  heroHeadline: 'More than music:',
   heroSupportingTitle: 'Why Hip-Hop Belongs in Education',
   heroDescription:
     'Hip-hop is a cultural movement where communities communicate lived experience, build belonging, critique inequality, and practice multiple forms of literacy. Our Multimodal Media Project examines how culturally grounded music, visuals, and student perspectives can strengthen classroom engagement without sacrificing academic rigor.',
