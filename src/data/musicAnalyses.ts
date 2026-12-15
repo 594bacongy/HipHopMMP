@@ -154,7 +154,7 @@ export const songAnalyses: SongAnalysis[] = [
       vocalDelivery:
         'Delivered in an unhurried, direct, conversational cadence devoid of boastful vocal gloss, mirroring solemn testimonial storytelling while building urgency across the chorus.',
       scopeNote:
-        'Gap note & supplemental attribution: While Roy K.’s primary PDF analysis focused on lyrics and visual cinematography, the observable audio summary above integrates verified recording credits and sonic listening observations without fabricating unverified key signatures, tempo/BPM measurements, or sample clearances.',
+        'Note: Roy K.’s original analysis focused on the lyrics and music video. The audio notes above use only details that can be clearly heard in the song or confirmed in the official credits. They do not include guesses about the song’s key, tempo, or samples.',
     },
     culturalAndPoliticalSignificance: [
       'Creates a high-visibility platform for articulating lived realities often excluded from mainstream civic commentary.',
