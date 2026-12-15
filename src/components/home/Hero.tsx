@@ -118,7 +118,7 @@ export function Hero() {
               </p>
             </div>
             <div className="md:col-span-9">
-              <p className="font-editorial text-2xl leading-snug text-[#F4F0EB] sm:text-[1.75rem]">
+              <p className="font-editorial border-l-4 border-[#E14B73] bg-[#1C1A1E] px-5 py-4 text-2xl leading-snug text-[#F4F0EB] sm:px-6 sm:py-5 sm:text-[1.75rem]">
                 &ldquo;{projectOverview.centralResearchQuestion}&rdquo;
               </p>
             </div>
