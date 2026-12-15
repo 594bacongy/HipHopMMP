@@ -15,9 +15,8 @@ export const Footer: React.FC = () => {
               {abstractContent.artist}
             </p>
           </div>
-          <div id="team" className="scroll-mt-24 lg:col-span-7">
+          <div className="lg:col-span-7">
             <h3 className="font-display text-base font-semibold text-[#F4F0EB]">{abstractContent.authors}</h3>
-            <p className="mt-4 text-sm leading-relaxed text-[#B8B2B7]">{abstractContent.abstract[0]}</p>
           </div>
         </div>
 
@@ -37,10 +36,10 @@ export const Footer: React.FC = () => {
         <div className="flex flex-col justify-between gap-6 pt-8 text-sm sm:flex-row sm:items-center">
           <nav aria-label="Footer navigation" className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm">
             <a href="#about" className="transition-colors hover:text-[#F4F0EB]">About</a>
-            <a href="#music" className="transition-colors hover:text-[#F4F0EB]">Music analysis</a>
-            <a href="#media" className="transition-colors hover:text-[#F4F0EB]">Photos</a>
-            <a href="#featured-video" className="transition-colors hover:text-[#F4F0EB]">Videos</a>
+            <a href="#photos" className="transition-colors hover:text-[#F4F0EB]">Photos</a>
+            <a href="#videos" className="transition-colors hover:text-[#F4F0EB]">Videos</a>
             <a href="#interviews" className="transition-colors hover:text-[#F4F0EB]">Interviews</a>
+            <a href="#music" className="transition-colors hover:text-[#F4F0EB]">Music analysis</a>
           </nav>
           <a href="#home" className="inline-flex items-center gap-2 text-[#F4F0EB] transition-colors hover:text-[#E14B73]">
             <ArrowUp className="h-4 w-4" aria-hidden="true" />

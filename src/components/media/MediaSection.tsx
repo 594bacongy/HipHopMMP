@@ -2,13 +2,16 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { ExternalLink, ArrowRight } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { abstractContent } from '@/data/abstractContent';
 
 export function MediaSection() {
   return (
-    <section id="media" aria-labelledby="media-heading" className="border-b border-[#302A30] bg-[#1C1A1E] py-16 sm:py-24">
+    <section id="photos" aria-labelledby="media-heading" className="border-b border-[#302A30] bg-[#1C1A1E] py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <p className="font-display mb-10 text-2xl font-semibold text-[#F4F0EB]">
+          Things to put on website :
+        </p>
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="text-sm font-medium text-[#E14B73]">Photos:</p>
@@ -32,7 +35,8 @@ export function MediaSection() {
             </figure>
           </div>
 
-          <div id="featured-video" className="scroll-mt-24 lg:col-span-7">
+          <div id="videos" className="scroll-mt-24 lg:col-span-7">
+            <span id="featured-video" className="sr-only" aria-hidden="true" />
             <p className="text-sm font-medium text-[#E14B73]">Videos:</p>
             <h3 className="font-display mt-3 text-3xl font-semibold text-[#F4F0EB]">{abstractContent.videoLabel}</h3>
             <div className="mt-6 overflow-hidden border border-[#302A30] bg-[#101012]">
@@ -58,12 +62,6 @@ export function MediaSection() {
           </div>
         </div>
 
-        <div className="mt-14 flex justify-end border-t border-[#302A30] pt-8">
-          <a href="#interviews" className="group inline-flex items-center gap-2 text-sm font-medium text-[#F4F0EB] transition-colors hover:text-[#E14B73]">
-            <span>Interviews</span>
-            <ArrowRight className="h-4 w-4 text-[#E14B73]" aria-hidden="true" />
-          </a>
-        </div>
       </div>
     </section>
   );
