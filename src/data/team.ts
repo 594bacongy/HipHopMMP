@@ -39,6 +39,7 @@ export const contributors: Contributor[] = [
     name: 'Nicholas S.',
     hasConfirmedRole: true,
     contributions: [
+      'Item 05: Collective synthesis & classroom design',
       'Final research conclusion and synthesis of group findings',
       'Integration of lyrical analysis, interview findings, and academic course readings',
       'Educational implications of hip-hop literacy, community building, and personalized classroom learning',

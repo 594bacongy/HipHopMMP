@@ -3,16 +3,15 @@ import { ResearchSynthesisData } from '@/types';
 /**
  * Completed Collective Conclusion & Research Synthesis Data
  *
- * Integrates the collective conclusion from the group document (pp. 16–18),
- * preserving anonymous/collective authorship without inventing unconfirmed
- * individual attribution.
+ * Item 05 was led and compiled by Nicholas S. from the collective conclusion
+ * in the group document (pp. 16–18), using findings from all group members.
  */
 export const researchSynthesisData: ResearchSynthesisData = {
   sectionTitle: 'Collective Conclusion & Synthesis',
   intro:
     'Across four complementary angles, including song and lyrical analysis, documentary video interpretation, student perspective interviews across Massachusetts and New Jersey, and EDUC 218 course scholarship, our group reached a clear, nuanced conclusion about the role hip-hop can play inside education.',
   collectiveConclusionAttributionNote:
-    'Collective Group Synthesis (adapted from Group Research Document, pp. 16–18; compiled across group members without altering unattributed group authorship).',
+    'Item 05 was led and compiled by Nicholas S. from the Group Research Document (pp. 16–18), using findings contributed by all group members.',
   collectiveConclusionParagraphs: [
     'Looking across “The Bigger Picture,” its music video imagery, four high school perspective interviews, and readings by Tricia Rose and Marc Lamont Hill, our research shows that hip-hop holds far deeper intellectual, emotional, and civic substance than commercial stereotypes suggest. Through literary craft, documentary cinematography, and candid personal storytelling, hip-hop gives listeners and students a vocabulary to examine racism, inequality, grief, identity, and collective action.',
     'Equally important, our interviews show a persistent gap between students’ cultural lives and traditional school classrooms. Participants at Malden, South River, and Barnstable high schools varied in how they preferred to learn. Some thrived in collaborative group discussions, while others preferred private reflective writing. All pointed toward greater engagement when assignments connected respectfully to their real experiences and removed fear of peer judgment.',
