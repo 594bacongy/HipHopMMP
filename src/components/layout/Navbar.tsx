@@ -35,48 +35,58 @@ export const Navbar: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => {
-      setScrolled(window.scrollY > 16);
-      if (window.scrollY < 160) {
-        setActiveId('');
-      }
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
-  useEffect(() => {
     const sections = NAV_ITEMS.flatMap((item) =>
       item.observeIds
         .map((id) => document.getElementById(id))
-        .filter((el): el is HTMLElement => Boolean(el))
+        .filter((element): element is HTMLElement => Boolean(element))
+        .map((element) => ({ element, navId: item.id }))
     );
 
-    if (sections.length === 0) return;
+    let animationFrame = 0;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+    const updateNavigation = () => {
+      animationFrame = 0;
+      setScrolled(window.scrollY > 16);
 
-        if (visible.length > 0) {
-          const targetId = visible[0].target.id;
-          const matched = NAV_ITEMS.find((item) => item.observeIds.includes(targetId));
-          if (matched) {
-            setActiveId(matched.id);
-          }
-        }
-      },
-      {
-        rootMargin: '-25% 0px -55% 0px',
-        threshold: [0.05, 0.2, 0.5],
+      if (window.scrollY < 120) {
+        setActiveId('');
+        return;
       }
-    );
 
-    sections.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
+      const activationLine = Math.min(
+        220,
+        Math.max(96, window.innerHeight * 0.22)
+      );
+      let currentId = '';
+
+      sections.forEach(({ element, navId }) => {
+        if (element.getBoundingClientRect().top <= activationLine) {
+          currentId = navId;
+        }
+      });
+
+      setActiveId(currentId);
+    };
+
+    const scheduleUpdate = () => {
+      if (animationFrame === 0) {
+        animationFrame = window.requestAnimationFrame(updateNavigation);
+      }
+    };
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate);
+    window.addEventListener('hashchange', scheduleUpdate);
+    updateNavigation();
+
+    return () => {
+      window.removeEventListener('scroll', scheduleUpdate);
+      window.removeEventListener('resize', scheduleUpdate);
+      window.removeEventListener('hashchange', scheduleUpdate);
+      if (animationFrame !== 0) {
+        window.cancelAnimationFrame(animationFrame);
+      }
+    };
   }, []);
 
   useEffect(() => {
@@ -109,7 +119,10 @@ export const Navbar: React.FC = () => {
         {/* Wordmark (acts as Home button) */}
         <a
           href="#home"
-          onClick={() => setMenuOpen(false)}
+          onClick={() => {
+            setMenuOpen(false);
+            setActiveId('');
+          }}
           className="font-display -ml-1 rounded-sm px-1 text-lg font-bold tracking-tight text-[#F4F0EB] transition-colors hover:text-[#E14B73] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] sm:text-xl"
         >
           Cultural Hip Hop
@@ -123,6 +136,7 @@ export const Navbar: React.FC = () => {
               <a
                 key={item.id}
                 href={item.href}
+                onClick={() => setActiveId(item.id)}
                 aria-current={isActive ? 'location' : undefined}
                 className={`relative rounded-sm py-2 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] ${
                   isActive
@@ -169,7 +183,10 @@ export const Navbar: React.FC = () => {
                 <a
                   key={item.id}
                   href={item.href}
-                  onClick={() => setMenuOpen(false)}
+                  onClick={() => {
+                    setMenuOpen(false);
+                    setActiveId(item.id);
+                  }}
                   aria-current={isActive ? 'location' : undefined}
                   className={`font-display block border-l-2 px-3 py-3 text-lg font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] ${
                     isActive
@@ -184,21 +201,30 @@ export const Navbar: React.FC = () => {
             <div className="mt-4 flex flex-wrap gap-4 border-t border-[#302A30] pt-4 text-xs text-[#B8B2B7]">
               <a
                 href="#global"
-                onClick={() => setMenuOpen(false)}
+                onClick={() => {
+                  setMenuOpen(false);
+                  setActiveId('education');
+                }}
                 className="hover:text-[#E14B73]"
               >
                 Global Hip-Hop
               </a>
               <a
                 href="#classroom"
-                onClick={() => setMenuOpen(false)}
+                onClick={() => {
+                  setMenuOpen(false);
+                  setActiveId('education');
+                }}
                 className="hover:text-[#E14B73]"
               >
                 Classroom Guide
               </a>
               <a
                 href="#sources"
-                onClick={() => setMenuOpen(false)}
+                onClick={() => {
+                  setMenuOpen(false);
+                  setActiveId('synthesis');
+                }}
                 className="hover:text-[#E14B73]"
               >
                 Sources
