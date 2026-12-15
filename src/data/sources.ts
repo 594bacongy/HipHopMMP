@@ -79,19 +79,12 @@ export const sourceReferences: SourceReference[] = [
     id: 'ai-assistance-citation-2026',
     category: 'AI Attribution',
     apaCitation:
-      'Antigravity / Large Language Model Coding Assistant. (2026). Next.js responsiveness and animation implementation [AI assistance tool output used under student supervision for UMass Amherst EDUC 218 MMP website integration].',
-    usedIn: 'Next.js Responsiveness & Animation',
+      'Antigravity / Large Language Model Coding Assistant. (2026). Website animation implementation [AI assistance tool output used under student supervision for UMass Amherst EDUC 218 MMP website integration].',
+    usedIn: 'Website Animation',
   },
 ];
 
 export const aiDisclosure: AiDisclosureData = {
-  policyReference:
-    'Per Dr. Kofi-Charu Nat Turner’s EDUC 218 Fall 2026 Syllabus (“AI is allowed with attribution”): any AI-assisted material informing student coursework must be cited both in context and in the reference list.',
   disclosureStatement:
-    'All primary analyses of “The Bigger Picture,” all ten selected screenshots, all four interview transcripts and comparative findings, and the core connections to Tricia Rose and Marc Lamont Hill originate directly from our group’s research document. AI assistance was used only for the Next.js responsiveness and animation portions of the website. The website’s fonts came from an online template and were not AI-generated.',
-  specificUses: [
-    'Next.js responsiveness and animation implementation',
-  ],
-  verificationStatus:
-    'Pending final review and approval by all four group members (Roy K., Kellen S., Sophia S., Nicholas S.) before December 15–16, 2026 presentations.',
+    'AI was only used for the animation of the website and nothing else.',
 };

@@ -307,8 +307,5 @@ export interface SourceReference {
 }
 
 export interface AiDisclosureData {
-  policyReference: string;
   disclosureStatement: string;
-  specificUses: string[];
-  verificationStatus: string;
 }

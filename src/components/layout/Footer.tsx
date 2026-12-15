@@ -82,19 +82,8 @@ export const Footer: React.FC = () => {
               <h3 className="font-display mt-2 text-lg font-semibold text-[#F4F0EB]">
                 AI-Use Disclosure (EDUC 218 Policy)
               </h3>
-              <p className="mt-2 text-xs leading-relaxed text-[#F4F0EB]">
-                {aiDisclosure.policyReference}
-              </p>
               <p className="mt-3 text-xs leading-relaxed text-[#B8B2B7]">
                 {aiDisclosure.disclosureStatement}
-              </p>
-              <ul className="mt-4 space-y-1.5 border-t border-[#302A30] pt-3 text-xs text-[#B8B2B7]">
-                {aiDisclosure.specificUses.map((use, idx) => (
-                  <li key={idx}>&bull; {use}</li>
-                ))}
-              </ul>
-              <p className="mt-3 text-[11px] font-medium text-[#E14B73]">
-                {aiDisclosure.verificationStatus}
               </p>
             </div>
 
