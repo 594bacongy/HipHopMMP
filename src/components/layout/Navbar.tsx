@@ -201,7 +201,7 @@ export const Navbar: React.FC = () => {
                 onClick={() => setMenuOpen(false)}
                 className="hover:text-[#E14B73]"
               >
-                Sources & AI Attribution
+                Sources
               </a>
             </div>
           </div>

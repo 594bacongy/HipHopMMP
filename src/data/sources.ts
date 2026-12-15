@@ -1,7 +1,7 @@
-import { AiDisclosureData, SourceReference } from '@/types';
+import { SourceReference } from '@/types';
 
 /**
- * Verified APA References & Mandatory Course AI-Use Disclosure
+ * Verified APA References
  *
  * Structured per EDUC 218 Fall 2026 syllabus requirements (Dr. Kofi-Charu Nat Turner).
  * Any unverified publication detail is explicitly flagged rather than fabricated.
@@ -45,7 +45,7 @@ export const sourceReferences: SourceReference[] = [
     category: 'Supplemental Global & Syllabus',
     apaCitation:
       'Turner, K.-C. N. (2026, Fall). EDUC 218: Hip Hop Nation Language and Literacy Practices [Course syllabus]. College of Education, University of Massachusetts Amherst.',
-    usedIn: 'Critical Pedagogy Framework, Five Elements, & AI Attribution Standards',
+    usedIn: 'Critical Pedagogy Framework & Five Elements',
   },
   {
     id: 'alim-ibrahim-pennycook-2009',
@@ -75,16 +75,4 @@ export const sourceReferences: SourceReference[] = [
       'Magubane, Z. (2006). Globalization and gangster rap: Hip hop in the post-apartheid city. In D. Basu & S. J. Lemelle (Eds.), The vinyl ain’t final: Hip hop and the globalization of black popular culture. Pluto Press. (Featured alongside Black Noise / Heal the Hood, EDUC 218 Week 11).',
     usedIn: 'Supplemental Global Hip-Hop Context',
   },
-  {
-    id: 'ai-assistance-citation-2026',
-    category: 'AI Attribution',
-    apaCitation:
-      'Antigravity / Large Language Model Coding Assistant. (2026). Website animation implementation [AI assistance tool output used under student supervision for UMass Amherst EDUC 218 MMP website integration].',
-    usedIn: 'Website Animation',
-  },
 ];
-
-export const aiDisclosure: AiDisclosureData = {
-  disclosureStatement:
-    'AI was only used for the animation of the website and nothing else.',
-};

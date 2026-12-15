@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowUp, ExternalLink } from 'lucide-react';
 import { contributors } from '@/data/team';
-import { aiDisclosure, sourceReferences } from '@/data/sources';
+import { sourceReferences } from '@/data/sources';
 import { projectOverview } from '@/data/projectInfo';
 
 export const Footer: React.FC = () => {
@@ -65,63 +65,45 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Full APA References & Mandatory AI-Use Attribution */}
+        {/* Full APA References */}
         <div
           id="sources"
           className="scroll-mt-24 border-b border-[#302A30] py-14"
         >
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12">
-            {/* Academic Integrity & AI-Use Disclosure */}
-            <div
-              id="ai-disclosure"
-              className="scroll-mt-24 border-l-2 border-[#9B123D] bg-[#1C1A1E] p-6 lg:col-span-5"
-            >
-              <p className="font-meta text-xs text-[#E14B73]">
-                Academic integrity &amp; AI attribution
-              </p>
-              <h3 className="font-display mt-2 text-lg font-semibold text-[#F4F0EB]">
-                AI-Use Disclosure (EDUC 218 Policy)
-              </h3>
-              <p className="mt-3 text-xs leading-relaxed text-[#B8B2B7]">
-                {aiDisclosure.disclosureStatement}
-              </p>
-            </div>
-
-            {/* Verified APA Reference List */}
-            <div className="lg:col-span-7">
-              <h3 className="font-display text-lg font-semibold text-[#F4F0EB]">
-                References (APA 7th edition format)
-              </h3>
-              <ul className="mt-5 space-y-4">
-                {sourceReferences.map((source) => (
-                  <li
-                    key={source.id}
-                    className="border-b border-[#302A30] pb-4 text-xs leading-relaxed last:border-b-0 last:pb-0"
-                  >
-                    <p className="font-meta text-[11px] text-[#E14B73]">
-                      {source.category} &middot; Used in {source.usedIn}
+          {/* Verified APA Reference List */}
+          <div>
+            <h3 className="font-display text-lg font-semibold text-[#F4F0EB]">
+              References (APA 7th edition format)
+            </h3>
+            <ul className="mt-5 space-y-4">
+              {sourceReferences.map((source) => (
+                <li
+                  key={source.id}
+                  className="border-b border-[#302A30] pb-4 text-xs leading-relaxed last:border-b-0 last:pb-0"
+                >
+                  <p className="font-meta text-[11px] text-[#E14B73]">
+                    {source.category} &middot; Used in {source.usedIn}
+                  </p>
+                  <p className="mt-1 text-[#F4F0EB]">{source.apaCitation}</p>
+                  {source.verificationFlag && (
+                    <p className="mt-1 text-[11px] text-[#B8B2B7]">
+                      Note: {source.verificationFlag}
                     </p>
-                    <p className="mt-1 text-[#F4F0EB]">{source.apaCitation}</p>
-                    {source.verificationFlag && (
-                      <p className="mt-1 text-[11px] text-[#B8B2B7]">
-                        Note: {source.verificationFlag}
-                      </p>
-                    )}
-                    {source.url && (
-                      <a
-                        href={source.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-1.5 inline-flex items-center gap-1 text-[#E14B73] hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] rounded-sm"
-                      >
-                        <span>{source.url}</span>
-                        <ExternalLink className="h-3 w-3" aria-hidden="true" />
-                      </a>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </div>
+                  )}
+                  {source.url && (
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1.5 inline-flex items-center gap-1 text-[#E14B73] hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] rounded-sm"
+                    >
+                      <span>{source.url}</span>
+                      <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                    </a>
+                  )}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
 

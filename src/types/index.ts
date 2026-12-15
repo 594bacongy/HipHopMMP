@@ -299,13 +299,9 @@ export interface Contributor {
 
 export interface SourceReference {
   id: string;
-  category: 'Primary Media' | 'Course Scholarship' | 'Group Fieldwork' | 'Supplemental Global & Syllabus' | 'AI Attribution';
+  category: 'Primary Media' | 'Course Scholarship' | 'Group Fieldwork' | 'Supplemental Global & Syllabus';
   apaCitation: string;
   usedIn: string;
   url?: string;
   verificationFlag?: string;
-}
-
-export interface AiDisclosureData {
-  disclosureStatement: string;
 }
