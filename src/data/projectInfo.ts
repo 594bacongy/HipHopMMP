@@ -91,7 +91,7 @@ export const projectOverview: ProjectOverview = {
       title: 'Collective synthesis & classroom design',
       summary:
         'Cross-study synthesis turning literary findings, visual evidence, student preferences, and EDUC 218 critical pedagogy into practical, choice-based recommendations.',
-      contributorNote: 'Research group synthesis',
+      contributorNote: 'Led by Nicholas S.',
     },
   ],
   recurringThemes: [
