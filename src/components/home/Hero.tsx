@@ -114,7 +114,7 @@ export function Hero() {
           <div className="grid grid-cols-1 gap-3 md:grid-cols-12 md:items-baseline">
             <div className="md:col-span-3">
               <p className="text-sm font-medium text-[#E14B73]">
-                Central research question
+                Project Goal
               </p>
             </div>
             <div className="md:col-span-9">

@@ -98,7 +98,7 @@ export function MusicSection() {
             {/* 1. Overall message */}
             <article id="music-overview" className="scroll-mt-24">
               <h3 className="font-display text-2xl font-semibold text-[#F4F0EB]">
-                Overall message
+                Overall message:
               </h3>
               <div className="mt-5 grid grid-cols-1 gap-6 md:grid-cols-2">
                 {analysis.overallMessage.map((paragraph, index) => (
@@ -120,7 +120,7 @@ export function MusicSection() {
             <article id="music-lyrics" className="scroll-mt-24 border-t border-[#302A30] pt-12">
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 className="font-display text-2xl font-semibold text-[#F4F0EB]">
-                  Lyrical analysis
+                  Lyric Analysis:
                 </h3>
                 <p className="font-meta text-xs text-[#B8B2B7]">
                   Brief excerpts &middot; All 7 group interpretations
@@ -211,7 +211,7 @@ export function MusicSection() {
             {/* 3. Literary & artistic techniques */}
             <article id="music-techniques" className="scroll-mt-24 border-t border-[#302A30] pt-12">
               <h3 className="font-display text-2xl font-semibold text-[#F4F0EB]">
-                Artistic and literary techniques
+                Literary and Artistic Techniques:
               </h3>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#B8B2B7]">
                 Demonstrating how hip-hop verse employs the same close-reading
@@ -302,7 +302,7 @@ export function MusicSection() {
                   Nuance and contradictions
                 </p>
                 <h3 className="font-display mt-2 text-2xl font-semibold text-[#F4F0EB]">
-                  Complexities of hip-hop
+                  Complexities of Hip-Hop:
                 </h3>
                 <p className="mt-3 text-base leading-relaxed text-[#F4F0EB]">
                   {analysis.complexitiesOfHipHop.summary}
@@ -325,7 +325,7 @@ export function MusicSection() {
             <div className="grid grid-cols-1 gap-10 border-t border-[#302A30] pt-12 md:grid-cols-2">
               <article id="music-significance" className="scroll-mt-24">
                 <h3 className="font-display text-xl font-semibold text-[#F4F0EB]">
-                  Cultural and political significance
+                  Cultural and Political Significance:
                 </h3>
                 <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[#B8B2B7]">
                   {analysis.culturalAndPoliticalSignificance.map((item, i) => (
@@ -338,7 +338,7 @@ export function MusicSection() {
 
               <article id="music-classroom" className="scroll-mt-24">
                 <h3 className="font-display text-xl font-semibold text-[#F4F0EB]">
-                  Educational significance
+                  Educational Significance:
                 </h3>
                 <ul className="mt-5 space-y-3 text-sm leading-relaxed text-[#B8B2B7]">
                   {analysis.educationalSignificance.map((item, i) => (

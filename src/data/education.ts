@@ -10,9 +10,9 @@ import { EducationSectionData } from '@/types';
  */
 export const educationSectionData: EducationSectionData = {
   contributor: 'Sophia S.',
-  sectionTitle: 'Why Hip Hop Belongs in the Classroom',
+  sectionTitle: 'Course Reading Connections - Sophia',
   intro:
-    'Bringing hip-hop into academic spaces does not mean abandoning traditional literature or forcing a single genre on every student. Grounded in Sophia S.’s connections to Tricia Rose and Marc Lamont Hill and aligned with the EDUC 218 critical pedagogy framework, this section shows how culturally responsive teaching builds academic rigor through lived experience, critical questioning, and multimodal inquiry.',
+    'Select two distinct academic readings from our course. Beats, Rhymes, and Classroom Life - Marc Lamont Hill. The Hip Hop Wars - Tricia Rose (Chapter 12). Identify relevant concepts and quotations with proper citations.',
   readings: [
     {
       id: 'tricia-rose-hip-hop-wars',
@@ -23,16 +23,16 @@ export const educationSectionData: EducationSectionData = {
       chapter: 'Chapter 12',
       page: '264',
       quote:
-        'Our place of weakness makes us vulnerable but also opens us up to our greatest places of connection. This is why music must be revered not discarded.',
+        'Our place of weakness makes us vulnerable but also opens us up to our greatest places of connection.This is why music must be revered not discarded.',
       quoteSpeaker: 'Tricia Rose',
       speakerAttributionNote:
         'Tricia Rose, The Hip Hop Wars (2008), Chapter 12, p. 264',
       interpretation:
-        'Applying hip-hop literacy in classrooms allows students to examine both themselves and their broader communities. Rather than discarding hip-hop because mainstream commercial markets frequently amplify violence or stereotypes, Rose argues that artistic vulnerability invites shared recognition and empathy, giving students a critical lens to link personal struggle to historical and contemporary social structures.',
+        'Learning how to apply the concepts of hip-hop literacy on a daily basis can help students gain a better understanding of themselves and the community around them. Especially with analyzing different pieces of music and connecting it back to past experiences or problems in the current society.',
       connectionToProject: [
-        'Illuminates why Lil Baby’s open expression of fear (“I see blue lights, I get scared and start runnin’”), trauma, and civic responsibility in “The Bigger Picture” resonates across audiences rather than registering merely as commercial spectacle.',
-        'Challenges commercial caricatures of hip-hop by pairing cultural advocacy with candid examination of the contradictions inside the music itself.',
-        'Supports Kellen’s interview findings on private writing: students value spaces where vulnerability deepens connection without inviting peer ridicule.',
+        'Going back to the bigger picture MV which was created by Lil’ Baby to speak out against police brutality; which is a perfect example of how people can use hip-hop to not only talk about themselves, but to also advocate for their community.',
+        'There is a big misconception about hip-hop where people think that it only references drugs and gangster life due to the commercialization of one specific sub-genre of hip-hop.',
+        "Teaching hip-hop pedagogy can remove this bias while also making classes more engaging and relatable to a student's everyday life.",
       ],
     },
     {
@@ -50,11 +50,9 @@ export const educationSectionData: EducationSectionData = {
       speakerAttributionNote:
         'Jay, a student participant quoted in Marc Lamont Hill’s Beats, Rhymes, and Classroom Life (2009), Chapter 4',
       interpretation:
-        'Recognizing that others navigate comparable pressures eases the isolation young people frequently feel inside traditional schooling. As Sophia’s analysis emphasizes, adults often underestimate how thoughtfully teenagers process their social environments. When classrooms engage stories rooted in students’ worlds, young people gain room to reflect critically on identity, circumstance, and belonging.',
+        "Being able to relate to someone or understand someone else's struggles helps people feel less alone in their own experiences.",
       connectionToProject: [
-        'Connects directly to Lil Baby’s first-person verse in “The Bigger Picture,” transforming solitary distress into collective witness (“we can storm any weather”).',
-        'Reinforces Interviews 2, 3, and 4: students consistently reported higher investment when English assignments connected to their personal identities and contemporary realities rather than feeling disconnected.',
-        'Shows how trusting student voice builds mutual recognition between classmates and educators.',
+        'This is especially important for kids as they may have a more nuanced point of view of their situations compared to adults who have a better understanding of their surroundings, so being able to hear from people similar to them can help with figuring out their life a little better.',
       ],
     },
   ],

@@ -23,11 +23,11 @@ export const projectOverview: ProjectOverview = {
   heroHeadline: 'More than music:',
   heroSupportingTitle: 'Why Hip-Hop Belongs in Education',
   heroDescription:
-    'Hip-hop is a cultural movement where communities communicate lived experience, build belonging, critique inequality, and practice multiple forms of literacy. Our Multimodal Media Project examines how culturally grounded music, visuals, and student perspectives can strengthen classroom engagement without sacrificing academic rigor.',
+    'For our multimodal media project, we wanted to make a digital website using videos, interviews, music analysis, and photos to demonstrate how Hip-hop is not simply entertainment.',
   heroComplexityNote:
-    'This research explores both the educational promise and the real complexities of bringing hip-hop into schools while recognizing that students engage with culture differently and no single genre speaks for everyone.',
+    "We believe it's a cultural movement that allows all kinds of people to express themselves creatively and be able to feel a sense of belonging and pride in their community.",
   centralResearchQuestion:
-    'How can hip-hop bridge students’ lived experiences and formal academic learning while honoring critical reflection, diverse voices, and multiple forms of literacy?',
+    'Our goal is to demonstrate how Hip Hop extends beyond entertainment and serves as a cultural movement that allows people to express themselves, develop a sense of identity and belonging, and address social and political issues that are often overlooked by mainstream media.',
   researchAtAGlance: [
     {
       value: '4',
@@ -56,41 +56,41 @@ export const projectOverview: ProjectOverview = {
     'Rather than arguing that hip-hop should replace canonical literature or be required uniformly for every student, our findings demonstrate how offering hip-hop alongside traditional coursework helps students examine complex social realities, practice analytical rigor, and connect school writing to lived life.',
   ],
   methodologyIntro:
-    'Our project integrates five completed research components into one connected argument linking artistic analysis, student experience, educational theory, and classroom practice.',
+    'Each group member will complete the following five components independently. We will then combine our findings into one cohesive website.',
   approaches: [
     {
       number: '01',
       title: 'Song and lyrical analysis',
       summary:
-        'Close reading of Lil Baby’s “The Bigger Picture” across seven lyrical excerpts, eight literary devices, and the artist’s own public contradictions.',
+        'Select one song from a well-known or local Hip Hop artist. Analyze its lyrics, beats, message, and cultural significance. Explain how the artist uses music to communicate personal experiences or address larger social, cultural, or political issues.',
       contributorNote: 'Led by Roy K.',
     },
     {
       number: '02',
       title: 'Qualitative student interviews',
       summary:
-        'Four structured interviews across three high schools in Massachusetts and New Jersey examining classroom exposure to hip-hop, assignment engagement, and private reflective writing.',
+        'Through conducting interviews with individuals from 2 different states and experiences, we hoped to better understand how students and the youth experience hip hop in education and how personal background influences their perspectives on learning and self-expression.',
       contributorNote: 'Led by Kellen S.',
     },
     {
       number: '03',
       title: 'Music video & visual analysis',
       summary:
-        'Frame-by-frame analysis of ten screenshots from the official music video alongside documentary cinematography, protest signage, and multimodal literacy.',
+        'Select one music video, album cover, photograph, or relevant video. Analyze its message, symbolism, and cultural significance. Explain how the visual communicates ideas or experiences that may be overlooked by mainstream media.',
       contributorNote: 'Led by Roy K.',
     },
     {
       number: '04',
       title: 'Course reading connections',
       summary:
-        'Theoretical synthesis connecting Marc Lamont Hill’s Beats, Rhymes, and Classroom Life (Ch. 4) and Tricia Rose’s The Hip Hop Wars (Ch. 12, p. 264) to lived struggle and pedagogy.',
+        'Select two distinct academic readings from our course. Beats, Rhymes, and Classroom Life - Marc Lamont Hill. The Hip Hop Wars - Tricia Rose (Chapter 12). Identify relevant concepts and quotations with proper citations.',
       contributorNote: 'Led by Sophia S.',
     },
     {
       number: '05',
       title: 'Collective synthesis & classroom design',
       summary:
-        'Cross-study synthesis turning literary findings, visual evidence, student preferences, and EDUC 218 critical pedagogy into practical, choice-based recommendations.',
+        'Summarize your main findings. Explain how your research demonstrates that Hip Hop is more than entertainment. Discuss its influence on individuals, communities, and larger social or political issues.',
       contributorNote: 'Led by Nicholas S.',
     },
   ],
@@ -99,49 +99,49 @@ export const projectOverview: ProjectOverview = {
       number: 'Theme 01',
       title: 'Identity and self-expression',
       description:
-        'Hip-hop gives artists and students language to articulate fear, environment, and personal growth in their own voices.',
+        'Hip Hop extends beyond entertainment and serves as a cultural movement that allows people to express themselves, develop a sense of identity and belonging, and address social and political issues that are often overlooked by mainstream media.',
       evidenceConnections: [
-        'Hill (2009, Ch. 4) highlights how honest storytelling helps youth make sense of complex personal realities.',
-        'Interview 3 and Interview 4 emphasized free writing and private reflection as essential spaces to express authentic thoughts without social pressure.',
+        "Being able to relate to someone or understand someone else's struggles helps people feel less alone in their own experiences.",
+        'Hip hop frequently revolves around communicating personal experiences, social issues, identity and cultural perspectives, all of which are in the “classic” English class.',
       ],
     },
     {
       number: 'Theme 02',
       title: 'Community and belonging',
       description:
-        'Shared music, coordinated protest imagery, and honest vulnerability reduce personal isolation and build mutual recognition.',
+        "We believe it's a cultural movement that allows all kinds of people to express themselves creatively and be able to feel a sense of belonging and pride in their community.",
       evidenceConnections: [
-        'Rose (2008, p. 264) explains that vulnerability opens up “our greatest places of connection”; Jay in Hill notes feeling relief that “it’s not just you.”',
-        'Visual frames (Images 1, 5, and 10) and Interviews 1–2 show belonging through shared dress, intergenerational solidarity, and collaborative peer discussion.',
+        'Our place of weakness makes us vulnerable but also opens us up to our greatest places of connection.This is why music must be revered not discarded.',
+        'You don’t be happy ‘cause they going through it but it feel good to know it’s not just you.',
       ],
     },
     {
       number: 'Theme 03',
       title: 'Critical literacy and education',
       description:
-        'Examining lyrics as literature develops close reading, structural thinking, and historical inquiry inside English and history classrooms.',
+        'Demonstrates how hip-hop can function as a form of informal education.',
       evidenceConnections: [
-        'Roy’s song study identifies metaphor, symbolism, juxtaposition, and double-meaning wordplay in “The Bigger Picture.”',
-        'Interview 1 documented hip-hop’s political and social history appearing productively in high school history coursework.',
+        'Students can analyze literary techniques such as metaphors, symbolism, repetition, and wordplay through hip-hop lyrics.',
+        "Incorporating hip-hop into classrooms can help bridge the gap between academic material and students' cultural experiences.",
       ],
     },
     {
       number: 'Theme 04',
       title: 'Political expression and social justice',
       description:
-        'Hip-hop connects personal grief and policing fears directly to public debate over inequality, incarceration, and civic voting.',
+        'Demonstrates that hip-hop extends beyond entertainment and serves as a platform for political expression, social criticism, and education.',
       evidenceConnections: [
-        'Images 3, 6, 7, 8, and 9 trace policing presence, armed vs. peaceful demonstration tensions, Breonna Taylor posters, voter calls, and Martin Luther King Jr. signage.',
-        'Global syllabus case studies (South Africa and Japan) demonstrate localized resistance across varied political contexts.',
+        'Connects personal experiences to larger societal issues, including racial inequality, police brutality, and incarceration.',
+        'Encourages civic engagement through voting, protesting, and collective action.',
       ],
     },
     {
       number: 'Theme 05',
       title: 'Multimodal cultural expression',
       description:
-        'Meaning in hip-hop moves simultaneously through beat, vocal cadence, written lyric, photography, fashion, gesture, and public space.',
+        'The combination of music, language, symbolism, and documentary footage demonstrates the multimodal nature of hip-hop.',
       evidenceConnections: [
-        'News broadcast audio opening “The Bigger Picture” pairs with alternating monochrome and color cinematography (Images 1–10) to build layered public arguments beyond printed prose.',
+        'Protest signs, clothing, gestures, and public spaces function as visual forms of literacy.',
       ],
     },
   ],
