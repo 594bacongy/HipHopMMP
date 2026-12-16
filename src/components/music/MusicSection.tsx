@@ -350,9 +350,6 @@ export function MusicSection() {
               </article>
             </div>
 
-            <p className="font-meta border-t border-[#302A30] pt-6 text-xs text-[#B8B2B7]">
-              {analysis.sourceNote}
-            </p>
           </div>
         </div>
 
