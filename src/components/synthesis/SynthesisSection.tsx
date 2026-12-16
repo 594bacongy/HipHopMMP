@@ -8,11 +8,9 @@ import { researchSynthesisData } from '@/data/synthesis';
 export function SynthesisSection() {
   const {
     sectionTitle,
-    intro,
     collectiveConclusionAttributionNote,
     collectiveConclusionParagraphs,
     synthesizedPillars,
-    limitationsAndCaveats,
     closingStatement,
   } = researchSynthesisData;
 
@@ -37,20 +35,6 @@ export function SynthesisSection() {
             >
               {sectionTitle}
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-[#B8B2B7]">
-              {intro}
-            </p>
-
-            <div className="mt-6 space-y-3 border-l-2 border-[#9B123D] pl-4">
-              <p className="font-meta text-[11px] text-[#E14B73]">
-                Scope &amp; balanced caveats
-              </p>
-              {limitationsAndCaveats.map((caveat, idx) => (
-                <p key={idx} className="text-xs leading-relaxed text-[#B8B2B7]">
-                  {caveat}
-                </p>
-              ))}
-            </div>
 
             <div className="mt-8 space-y-6">
               <article className="border border-[#302A30] bg-[#101012] p-3">
