@@ -83,7 +83,7 @@ export const projectOverview: ProjectOverview = {
       number: '04',
       title: 'Course reading connections',
       summary:
-        'Select two distinct academic readings from our course. Beats, Rhymes, and Classroom Life - Marc Lamont Hill. The Hip Hop Wars - Tricia Rose (Chapter 12). Identify relevant concepts and quotations with proper citations.',
+        'We selected two distinct academic readings from our course: Beats, Rhymes, and Classroom Life by Marc Lamont Hill and The Hip Hop Wars by Tricia Rose (Chapter 12). We identified relevant concepts and quotations with proper citations.',
       contributorNote: 'Led by Sophia S.',
     },
     {
