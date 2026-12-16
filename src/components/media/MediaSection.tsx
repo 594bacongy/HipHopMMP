@@ -221,9 +221,6 @@ export function MediaSection() {
           >
             {visualEssay.sectionTitle}
           </h2>
-          <p className="mt-5 text-base leading-relaxed text-[#B8B2B7] sm:text-lg">
-            {visualEssay.intro}
-          </p>
         </header>
 
         {/* Featured music video embed: non-autoplaying, responsive 16:9 */}
