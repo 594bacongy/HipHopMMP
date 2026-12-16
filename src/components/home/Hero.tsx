@@ -77,7 +77,7 @@ export function Hero() {
               </div>
               <figcaption className="flex flex-wrap items-center justify-between gap-2 border-t border-[#302A30] px-4 py-3 text-xs text-[#B8B2B7]">
                 <span>
-                  Still from Lil Baby, &ldquo;The Bigger Picture&rdquo; (2020)
+                  Still from Lil Baby, The Bigger Picture (2020)
                 </span>
                 <span className="font-meta text-[#B8B2B7]">
                   Image 5 &middot; Visual study
@@ -119,7 +119,7 @@ export function Hero() {
             </div>
             <div className="md:col-span-9">
               <p className="font-editorial border-l-4 border-[#E14B73] bg-[#1C1A1E] px-5 py-4 text-2xl leading-snug text-[#F4F0EB] sm:px-6 sm:py-5 sm:text-[1.75rem]">
-                &ldquo;{projectOverview.centralResearchQuestion}&rdquo;
+                {projectOverview.centralResearchQuestion}
               </p>
             </div>
           </div>

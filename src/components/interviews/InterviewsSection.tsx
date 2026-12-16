@@ -93,7 +93,7 @@ export function InterviewsSection() {
                     Question {String(item.number).padStart(2, '0')}
                   </span>
                   <h3 className="font-editorial mt-2 text-xl leading-snug text-[#F4F0EB] sm:text-2xl">
-                    &ldquo;{item.question}&rdquo;
+                    {item.question}
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-[#B8B2B7]">
                     {item.inquiryFocus}

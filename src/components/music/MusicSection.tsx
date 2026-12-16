@@ -127,7 +127,7 @@ export function MusicSection() {
                 </p>
               </div>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#B8B2B7]">
-                Brief excerpts from &ldquo;{analysis.title}&rdquo; paired with
+                Brief excerpts from {analysis.title} paired with
                 close literary interpretation rather than reproducing complete
                 copyrighted lyrics.
               </p>

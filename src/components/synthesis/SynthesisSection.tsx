@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
 import { researchSynthesisData } from '@/data/synthesis';
 
@@ -50,6 +51,80 @@ export function SynthesisSection() {
                 </p>
               ))}
             </div>
+
+            <div className="mt-8 space-y-6">
+              <article className="border border-[#302A30] bg-[#101012] p-3">
+                <div className="grid grid-cols-2 gap-3">
+                  <figure>
+                    <div className="relative aspect-[2/3] overflow-hidden bg-[#1C1A1E]">
+                      <Image
+                        src="/images/readings/beats-rhymes-classroom-life.jpg"
+                        alt="Cover of Beats, Rhymes, and Classroom Life"
+                        fill
+                        sizes="(max-width: 1024px) 45vw, 15vw"
+                        className="object-contain"
+                      />
+                    </div>
+                    <figcaption className="mt-2 text-[11px] leading-snug text-[#B8B2B7]">
+                      Beats, Rhymes, and Classroom Life
+                    </figcaption>
+                  </figure>
+                  <figure>
+                    <div className="relative aspect-[2/3] overflow-hidden bg-[#1C1A1E]">
+                      <Image
+                        src="/images/readings/marc-lamont-hill.jpg"
+                        alt="Marc Lamont Hill speaking into a microphone"
+                        fill
+                        sizes="(max-width: 1024px) 45vw, 15vw"
+                        className="object-cover"
+                      />
+                    </div>
+                    <figcaption className="mt-2 text-[11px] leading-snug text-[#B8B2B7]">
+                      Marc Lamont Hill
+                    </figcaption>
+                  </figure>
+                </div>
+                <p className="mt-3 border-t border-[#302A30] pt-3 text-xs leading-relaxed text-[#F4F0EB]">
+                  Marc Lamont Hill: author of Beats, Rhymes, and Classroom Life.
+                </p>
+              </article>
+
+              <article className="border border-[#302A30] bg-[#101012] p-3">
+                <div className="grid grid-cols-2 gap-3">
+                  <figure>
+                    <div className="relative aspect-[2/3] overflow-hidden bg-[#1C1A1E]">
+                      <Image
+                        src="/images/readings/hip-hop-wars.webp"
+                        alt="Cover of The Hip Hop Wars"
+                        fill
+                        sizes="(max-width: 1024px) 45vw, 15vw"
+                        className="object-contain"
+                      />
+                    </div>
+                    <figcaption className="mt-2 text-[11px] leading-snug text-[#B8B2B7]">
+                      The Hip Hop Wars
+                    </figcaption>
+                  </figure>
+                  <figure>
+                    <div className="relative aspect-[2/3] overflow-hidden bg-[#1C1A1E]">
+                      <Image
+                        src="/images/readings/tricia-rose.jpg"
+                        alt="Portrait of Tricia Rose"
+                        fill
+                        sizes="(max-width: 1024px) 45vw, 15vw"
+                        className="object-cover"
+                      />
+                    </div>
+                    <figcaption className="mt-2 text-[11px] leading-snug text-[#B8B2B7]">
+                      Tricia Rose
+                    </figcaption>
+                  </figure>
+                </div>
+                <p className="mt-3 border-t border-[#302A30] pt-3 text-xs leading-relaxed text-[#F4F0EB]">
+                  Tricia Rose: author of The Hip Hop Wars.
+                </p>
+              </article>
+            </div>
           </div>
 
           <div className="lg:col-span-7">
@@ -94,7 +169,7 @@ export function SynthesisSection() {
         {/* Closing editorial statement */}
         <div className="mt-16 border-t border-[#302A30] pt-12 text-center">
           <p className="font-editorial mx-auto max-w-3xl text-3xl leading-snug text-[#F4F0EB] sm:text-4xl">
-            &ldquo;{closingStatement}&rdquo;
+            {closingStatement}
           </p>
 
           <div className="mt-10 flex justify-center">
