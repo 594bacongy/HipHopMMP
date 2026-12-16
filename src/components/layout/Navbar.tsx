@@ -19,7 +19,7 @@ const NAV_ITEMS: NavItem[] = [
     id: 'education',
     href: '#education',
     label: 'Education',
-    observeIds: ['education', 'pedagogy', 'elements', 'global', 'classroom'],
+    observeIds: ['education', 'education-readings'],
   },
   {
     id: 'synthesis',
@@ -199,26 +199,6 @@ export const Navbar: React.FC = () => {
               );
             })}
             <div className="mt-4 flex flex-wrap gap-4 border-t border-[#302A30] pt-4 text-xs text-[#B8B2B7]">
-              <a
-                href="#global"
-                onClick={() => {
-                  setMenuOpen(false);
-                  setActiveId('education');
-                }}
-                className="hover:text-[#E14B73]"
-              >
-                Global Hip-Hop
-              </a>
-              <a
-                href="#classroom"
-                onClick={() => {
-                  setMenuOpen(false);
-                  setActiveId('education');
-                }}
-                className="hover:text-[#E14B73]"
-              >
-                Classroom Guide
-              </a>
               <a
                 href="#sources"
                 onClick={() => {
