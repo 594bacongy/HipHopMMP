@@ -107,59 +107,11 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        {/* Navigation & Return to Top */}
-        <div className="flex flex-col justify-between gap-6 pt-8 text-sm sm:flex-row sm:items-center">
-          <nav
-            aria-label="Footer navigation"
-            className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm"
-          >
-            <a href="#about" className="transition-colors hover:text-[#F4F0EB]">
-              About
-            </a>
-            <a href="#themes" className="transition-colors hover:text-[#F4F0EB]">
-              Themes
-            </a>
-            <a href="#music" className="transition-colors hover:text-[#F4F0EB]">
-              Music
-            </a>
-            <a href="#media" className="transition-colors hover:text-[#F4F0EB]">
-              Visuals
-            </a>
-            <a
-              href="#interviews"
-              className="transition-colors hover:text-[#F4F0EB]"
-            >
-              Interviews
-            </a>
-            <a
-              href="#education"
-              className="transition-colors hover:text-[#F4F0EB]"
-            >
-              Readings
-            </a>
-            <a
-              href="#global"
-              className="transition-colors hover:text-[#F4F0EB]"
-            >
-              Global
-            </a>
-            <a
-              href="#classroom"
-              className="transition-colors hover:text-[#F4F0EB]"
-            >
-              Classroom
-            </a>
-            <a
-              href="#synthesis"
-              className="transition-colors hover:text-[#F4F0EB]"
-            >
-              Conclusion
-            </a>
-          </nav>
-
+        {/* Return to Top */}
+        <div className="flex justify-end pt-8 text-sm">
           <a
             href="#home"
-            className="inline-flex items-center gap-2 self-start rounded-sm text-xs font-medium text-[#E14B73] transition-colors hover:text-[#F4F0EB] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73] sm:self-auto"
+            className="inline-flex items-center gap-2 rounded-sm text-xs font-medium text-[#E14B73] transition-colors hover:text-[#F4F0EB] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E14B73]"
           >
             <span>Return to top</span>
             <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
